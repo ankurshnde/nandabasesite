@@ -97,11 +97,13 @@ We welcome open-source contributions from developers, researchers, and enterpris
 
 Project NANDA is supported by a vibrant and rapidly expanding international ecosystem:
 
-- **10,000+** Community Members & Builders
-- **60+** Academic & Corporate Collaborations
-- **15+** Foundational Research Papers
-- **150+** Technical Webinars & Workshops
-- **15+** Global Hackathons & Residencies
+- **15,000+** Community Members & Builders
+- **80+** Academic & Corporate Collaborations
+- **25+** Foundational Research Papers
+- **250+** Technical Webinars & Talks
+- **25+** Global Hackathons & Residencies
+- **180+** Speakers & Domain Experts
+- **100+** Active Projects & Sandboxes
 - **20+** Regional Chapter Locations worldwide
 
 ---
@@ -114,7 +116,7 @@ Whether you are a developer building autonomous agents, a researcher investigati
 - **Contribute to Research:** Join our interdisciplinary working groups via the [Writing Group Guide](../publication/get-involved.md).
 - **Build with NANDA:** Explore our open-source tools on [GitHub](https://github.com/projnanda) and start building with the [NANDA Adapter](https://github.com/projnanda/adapter).
 - **Attend Events:** Join our weekly community calls, seminars, and technical workshops on [Lu.Ma](https://lu.ma/nanda).
-- **Start a Local Chapter:** Learn how to lead an agentic community in your city on the [Start a Chapter](../community/start-a-chapter.md) page.
+- **Global Chapters:** Learn how to lead an agentic community in your city on the [Global Chapters](../community/global-chapters.md) page.
 - **Institutional Partnerships:** Contact our core team at `contact@projectnanda.org` to discuss testbeds, enterprise pilots, or fellowship sponsorships.
 
 <div class="nanda-about-footer">

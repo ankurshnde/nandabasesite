@@ -13,113 +13,50 @@ description: Project NANDA is an open initiative building foundational discovery
 
 ## Latest Updates
 
-<div class="nanda-updates-list">
-  <!-- 1. IEEE TPS 2026 Workshop -->
-  <div class="nanda-update-row">
-    <div class="nanda-update-main">
-      <div class="nanda-update-meta">
-        <span class="nanda-update-context">IEEE TPS 2026</span>
-        <span class="nanda-update-sep">/</span>
-        <span class="nanda-update-type">Workshop &amp; CFP</span>
+<div class="nanda-wire-feed">
+  <article class="nanda-wire-entry">
+    <div class="nanda-wire-meta-row">
+      <div class="nanda-wire-meta-text">
+        <div class="nanda-wire-time-line">
+          <span class="nanda-wire-rel" data-timestamp="2026-12-03T12:00:00Z">Recent</span>
+          <span class="nanda-wire-date">Dec 3, 2026</span>
+        </div>
+        <div class="nanda-wire-byline">WebAgentica &bull; Cognizant, Mozilla Otari &amp; AWS</div>
       </div>
-      <div class="nanda-update-title">1st IEEE Workshop on Networked AI Agents (NANDA)</div>
-      <p class="nanda-update-desc">Co-located with IEEE TPS 2026 in San Jose, CA. Organized by Project NANDA &amp; MIT Media Lab, focusing on sandboxes, zero-trust security, privacy, and evaluation for decentralized agent networks with proceedings in IEEE Xplore.</p>
     </div>
-    <div class="nanda-update-side">
-      <a href="https://projectnanda.org/workshops/ieeetps26/" target="_blank" rel="noopener noreferrer" class="nanda-update-action">
-        <span>View Workshop &amp; CFP</span>
-        <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-      </a>
-    </div>
-  </div>
+    <h3 class="nanda-wire-headline">Build the Open Agentic Web with WebAgentica</h3>
+    <p>Project NANDA is contributing as a partner for the <a href="https://worldwideagenticweb.org/" target="_blank" rel="noopener noreferrer">Open Agentic Web Challenge</a>, hosted by Cognizant with technology contributions from Cognizant AI Lab, Mozilla Otari, and AWS.</p>
+    <p>Explore the <a href="webagentica/">WebAgentica architecture</a> for portable agents (<code>agent.pkg</code>) that can be created, hosted, and run anywhere, or <a href="https://cognizant-agenticweb.devpost.com/" target="_blank" rel="noopener noreferrer">join the challenge on Devpost</a>.</p>
+  </article>
 
-  <!-- 2. NandaHack -->
-  <div class="nanda-update-row">
-    <div class="nanda-update-main">
-      <div class="nanda-update-meta">
-        <span class="nanda-update-context">MIT Media Lab</span>
-        <span class="nanda-update-sep">/</span>
-        <span class="nanda-update-type">Hackathon</span>
+  <article class="nanda-wire-entry">
+    <div class="nanda-wire-meta-row">
+      <div class="nanda-wire-meta-text">
+        <div class="nanda-wire-time-line">
+          <span class="nanda-wire-rel" data-timestamp="2026-12-02T12:00:00Z">Recent</span>
+          <span class="nanda-wire-date">Dec 2, 2026</span>
+        </div>
+        <div class="nanda-wire-byline">Peter Danenberg, Vedh Krishnan &amp; Ramesh Raskar</div>
       </div>
-      <div class="nanda-update-title">NandaHack: Agentic AI Hackathon</div>
-      <p class="nanda-update-desc">Hosted by MIT Media Lab &amp; HCLTech. Building services that autonomous AI agents can discover and use independently; competing online with an in-person finale at MIT.</p>
     </div>
-    <div class="nanda-update-side">
-      <a href="https://nandahack.media.mit.edu/" target="_blank" rel="noopener noreferrer" class="nanda-update-action">
-        <span>Apply now</span>
-        <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-      </a>
-    </div>
-  </div>
+    <h3 class="nanda-wire-headline">Human-Agent fLow (HAL): Who Watches the Swarm?</h3>
+    <p>HAL explores how people understand, steer, and govern AI agents across three scales — from one assistant (HAL 1) and a team of agents (HAL 2) to multi-owner agent populations (HAL 3).</p>
+    <p>Read the <a href="hal/">HAL research and community overview</a>, watch the introductory talk, or browse the <a href="workshops/ieeetps26/assets/papers/who-watches-the-swarm.pdf" target="_blank" rel="noopener noreferrer">accompanying paper</a>.</p>
+  </article>
 
-  <!-- 3. Nanda Town & NEST Sandbox -->
-  <div class="nanda-update-row">
-    <div class="nanda-update-main">
-      <div class="nanda-update-meta">
-        <span class="nanda-update-context">Simulation Engine</span>
-        <span class="nanda-update-sep">/</span>
-        <span class="nanda-update-type">Testnet</span>
+  <article class="nanda-wire-entry">
+    <div class="nanda-wire-meta-row">
+      <div class="nanda-wire-meta-text">
+        <div class="nanda-wire-time-line">
+          <span class="nanda-wire-rel" data-timestamp="2026-10-01T12:00:00Z">Oct 1, 2026</span>
+          <span class="nanda-wire-date">Oct 1, 2026</span>
+        </div>
+        <div class="nanda-wire-byline">Project NANDA Editorial</div>
       </div>
-      <div class="nanda-update-title">Nanda Town &amp; NEST Multi-Agent Sandbox</div>
-      <p class="nanda-update-desc">An open-source testnet and sandbox built around NEST for designing and running multi-agent experiments, verifying protocol choices, and capturing JSON interaction traces.</p>
     </div>
-    <div class="nanda-update-side">
-      <a href="https://nandatown.projectnanda.org/" target="_blank" rel="noopener noreferrer" class="nanda-update-action">
-        <span>Explore Nanda Town</span>
-        <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-      </a>
-    </div>
-  </div>
-
-  <!-- 4. DataFacts -->
-  <div class="nanda-update-row">
-    <div class="nanda-update-main">
-      <div class="nanda-update-meta">
-        <span class="nanda-update-context">Provenance Layer</span>
-        <span class="nanda-update-sep">/</span>
-        <span class="nanda-update-type">Protocol</span>
-      </div>
-      <div class="nanda-update-title">Introducing DataFacts</div>
-      <p class="nanda-update-desc">As AI agents move from answering questions to executing autonomous actions, data provenance is essential. DataFacts documents dataset availability, freshness, authenticity, and access permissions — turning the Agentic Web into a verifiable data-to-decision ecosystem.</p>
-    </div>
-    <div class="nanda-update-side">
-      <a href="https://www.linkedin.com/company/projectnanda/" target="_blank" rel="noopener noreferrer" class="nanda-update-action">
-        <span>Read on LinkedIn</span>
-        <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-      </a>
-    </div>
-  </div>
-
-  <!-- 5. An Agent for Every Bostonian -->
-  <div class="nanda-update-row">
-    <div class="nanda-update-main">
-      <div class="nanda-update-meta">
-        <span class="nanda-update-context">Massachusetts Pilot</span>
-        <span class="nanda-update-sep">/</span>
-        <span class="nanda-update-type">Civic Agent</span>
-      </div>
-      <div class="nanda-update-title">An Agent for Every Bostonian</div>
-      <p class="nanda-update-desc">A civic pilot for sovereign AI agents — empowering residents with personal agents that navigate municipal services while keeping their personal data confidential and under their control.</p>
-    </div>
-    <div class="nanda-update-side">
-      <a href="https://civicagents.projectnanda.org/" target="_blank" rel="noopener noreferrer" class="nanda-update-action">
-        <span>Explore Civic Agents</span>
-        <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-      </a>
-    </div>
-  </div>
-</div>
-
----
-
-## Development Roadmap
-
-Project NANDA’s roadmap describes the development of an Internet of AI Agents across three core architectural phases:
-
-<div class="nanda-diagram-container" markdown="1">
-
-![Three Development Phases - Architectural Layers](assets/research/phases-diagram-2.png){ loading=lazy }
-
+    <h3 class="nanda-wire-headline">Project NANDA is on Substack</h3>
+    <p>Architectural breakdowns, research deep dives, and regular dispatches on building the open Agentic Web are published on <a href="https://projectnanda.substack.com/" target="_blank" rel="noopener noreferrer">Project NANDA’s Substack</a>.</p>
+  </article>
 </div>
 
 ---
@@ -143,10 +80,22 @@ We are pioneering the foundational infrastructure for the Internet of AI Agents 
 ### What Project NANDA includes
 
 * **[NANDA Index ↗](https://nandaindex.org/)** A federated, multi-operator directory of pointers from identity to authoritative source. Think of it as a quilt of independently run indexes, not one central database.   
-* **[AgentFacts ↗](https://host39.org/)** A signed capability record for each agent: what it does, how to reach it, and whether it's still valid.   
+* **[Nanda Town ↗](https://nandatown.projectnanda.org/)** An open-source sandbox for designing and running multi-agent experiments. A scenario defines agents, roles, rules, failures, protocol-layer choices, and metrics in YAML; Nanda Town runs it and records interaction traces as JSON for inspection or replay.
 * **[NANDA Adapter ↗](https://github.com/projnanda/adapter)** An open-source bridge that brings an existing agent — built with frameworks like LangChain or CrewAI, or custom logic — onto the network and makes it discoverable.   
-* **[NEST (NANDA Exchange Sandbox & Testnet) ↗](https://nest.projectnanda.org/)** An engine and command-line interface for building, testing, and replaying multi-agent scenarios. It is a test and integration environment, not the universal runtime required to invoke an agent on the open web.  
-* **[Nanda Town ↗](https://nandatown.projectnanda.org/)** An open-source sandbox built around NEST for designing and running multi-agent experiments. A scenario defines agents, roles, rules, failures, protocol-layer choices, and metrics in YAML; Nanda Town runs it and records interaction traces as JSON for inspection or replay.
+* **[WebAgentica](webagentica/)** An open architecture for portable web agents (`agent.pkg`) that anyone can create, publish, discover, download, and run with their own model, memory, tools, and budget.
+* **[Human-Agent fLow (HAL)](hal/)** A research and community initiative exploring how people understand, steer, and govern AI agents across individual (HAL 1), team (HAL 2), and population (HAL 3) scales.
+
+---
+
+## Development Roadmap
+
+Project NANDA’s roadmap describes the development of an Internet of AI Agents across three core architectural phases:
+
+<div class="nanda-diagram-container" markdown="1">
+
+![Three Development Phases - Architectural Layers](assets/research/phases-diagram-2.png){ loading=lazy }
+
+</div>
 
 ---
 
@@ -289,7 +238,7 @@ Cloud, research, infrastructure, safety, and venture leaders building the agent 
 </div>
 
 <div style="text-align: center; margin: 1.5rem 0 2.5rem 0;">
-  <a href="people/team/" class="nanda-action-btn">
+  <a href="people/advisors/#voices-shaping-the-open-agentic-web" class="nanda-action-btn">
     <span>See More Advisors and Key Voices</span>
     <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
   </a>
@@ -301,37 +250,37 @@ Cloud, research, infrastructure, safety, and venture leaders building the agent 
 
 <div class="nanda-stats-grid">
   <div class="nanda-stats-card">
-    <div class="nanda-stats-number">10,000+</div>
+    <div class="nanda-stats-number">15,000+</div>
     <div class="nanda-stats-label">Community Members</div>
     <div class="nanda-stats-desc">Global network participants</div>
   </div>
   <div class="nanda-stats-card">
-    <div class="nanda-stats-number">61</div>
+    <div class="nanda-stats-number">80+</div>
     <div class="nanda-stats-label">Collaborations</div>
-    <div class="nanda-stats-desc">Leading industry &amp; academic orgs</div>
+    <div class="nanda-stats-desc">Leading industry &amp; academic organizations</div>
   </div>
   <div class="nanda-stats-card">
-    <div class="nanda-stats-number">15+</div>
+    <div class="nanda-stats-number">25+</div>
     <div class="nanda-stats-label">Research Papers</div>
     <div class="nanda-stats-desc">Peer-reviewed publications &amp; preprints</div>
   </div>
   <div class="nanda-stats-card">
-    <div class="nanda-stats-number">150+</div>
+    <div class="nanda-stats-number">250+</div>
     <div class="nanda-stats-label">Webinars &amp; Talks</div>
     <div class="nanda-stats-desc">Technical briefings and workshops</div>
   </div>
   <div class="nanda-stats-card">
-    <div class="nanda-stats-number">15+</div>
+    <div class="nanda-stats-number">25+</div>
     <div class="nanda-stats-label">Hackathons</div>
     <div class="nanda-stats-desc">Global developer challenges</div>
   </div>
   <div class="nanda-stats-card">
-    <div class="nanda-stats-number">100+</div>
+    <div class="nanda-stats-number">180+</div>
     <div class="nanda-stats-label">Speakers</div>
     <div class="nanda-stats-desc">Keynotes and domain experts</div>
   </div>
   <div class="nanda-stats-card">
-    <div class="nanda-stats-number">75+</div>
+    <div class="nanda-stats-number">100+</div>
     <div class="nanda-stats-label">Active Projects</div>
     <div class="nanda-stats-desc">Open-source initiatives &amp; sandboxes</div>
   </div>
@@ -347,6 +296,30 @@ Cloud, research, infrastructure, safety, and venture leaders building the agent 
 ## Research & Publications
 
 Our research outlines the architectural and strategic foundations of the Agentic Web:
+
+### Initiative & Civic Applications Papers
+
+<div class="nanda-pub-list">
+  <a href="https://www.media.mit.edu/publications/digidoot-tradeoffs-in-achieving-citizen-centric-agentic-solutions/" target="_blank" rel="noopener noreferrer" class="nanda-pub-item">
+    <div class="nanda-pub-date">DEC 07, 2026</div>
+    <div class="nanda-pub-title">DigiDoot: Tradeoffs in Achieving Citizen-Centric Agentic Solutions</div>
+  </a>
+
+  <a href="workshops/ieeetps26/assets/papers/who-watches-the-swarm.pdf" target="_blank" rel="noopener noreferrer" class="nanda-pub-item">
+    <div class="nanda-pub-date">NOV 2026</div>
+    <div class="nanda-pub-title">Who Watches the Swarm? Human-Agent fLow (HAL) Across Individual, Team, and Population Scales</div>
+  </a>
+
+  <a href="webagentica/assets/paper/webagents-cic2026.pdf" target="_blank" rel="noopener noreferrer" class="nanda-pub-item">
+    <div class="nanda-pub-date">NOV 2026 &bull; CIC</div>
+    <div class="nanda-pub-title">WebAgents: Unbundling Agent Creation, Hosting, and Execution for an Agent-Native Web</div>
+  </a>
+
+  <a href="https://www.media.mit.edu/publications/ai-agents-for-kumbh-mela/" target="_blank" rel="noopener noreferrer" class="nanda-pub-item">
+    <div class="nanda-pub-date">JAN 10, 2025</div>
+    <div class="nanda-pub-title">AI Agents for Kumbh Mela</div>
+  </a>
+</div>
 
 ### Foundational Architecture Papers
 
@@ -551,58 +524,6 @@ The core architectural overview of Project NANDA, detailing the transition from 
 
 ---
 
-## Collaborators &amp; Contributors
-
-Project NANDA works with leading research universities, global technology enterprises, standards bodies, and open-source ecosystems:
-
-<div class="nanda-logos-marquee-container">
-  <div class="nanda-logos-marquee-track">
-    <div class="nanda-logo-roll-item" title="MIT"><img src="assets/companylogos/mit_logo.png" alt="MIT" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" title="Google"><img src="assets/companylogos/google_logo.png" alt="Google" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" title="Microsoft"><img src="assets/companylogos/microsoft_logo.png" alt="Microsoft" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" title="OpenAI"><img src="assets/companylogos/openai_logo.png" alt="OpenAI" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" title="Dell Technologies"><img src="assets/companylogos/dell_technologies_logo.png" alt="Dell Technologies" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" title="Deloitte"><img src="assets/companylogos/deloitte_logo.png" alt="Deloitte" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" title="AWS"><img src="assets/companylogos/aws_logo.png" alt="AWS" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" title="Qualcomm"><img src="assets/companylogos/qualcomm_logo.png" alt="Qualcomm" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" title="Meta"><img src="assets/companylogos/meta_logo.png" alt="Meta" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" title="Cisco"><img src="assets/companylogos/cisco_logo.png" alt="Cisco" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" title="HCLTech"><img src="assets/companylogos/hcltech.jpg" alt="HCLTech" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" title="NVIDIA"><img src="assets/companylogos/nvidia_logo.png" alt="NVIDIA" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" title="Stanford"><img src="assets/companylogos/stanford_logo.png" alt="Stanford" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" title="UC Berkeley"><img src="assets/companylogos/uc_berkeley_logo.png" alt="UC Berkeley" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" title="Akamai"><img src="assets/companylogos/akamai_logo.png" alt="Akamai" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" title="Salesforce"><img src="assets/companylogos/salesforce_logo.png" alt="Salesforce" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" title="Snowflake"><img src="assets/companylogos/snowflake_logo.png" alt="Snowflake" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" title="Intel"><img src="assets/companylogos/intel_logo.png" alt="Intel" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" title="Zscaler"><img src="assets/companylogos/zscaler_logo.png" alt="Zscaler" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" title="EPFL"><img src="assets/companylogos/epfl_logo.png" alt="EPFL" loading="lazy"></div>
-    <!-- Duplicate Set for Seamless Infinite Roll -->
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/mit_logo.png" alt="" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/google_logo.png" alt="" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/microsoft_logo.png" alt="" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/openai_logo.png" alt="" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/dell_technologies_logo.png" alt="" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/deloitte_logo.png" alt="" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/aws_logo.png" alt="" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/qualcomm_logo.png" alt="" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/meta_logo.png" alt="" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/cisco_logo.png" alt="" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/hcltech.jpg" alt="" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/nvidia_logo.png" alt="" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/stanford_logo.png" alt="" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/uc_berkeley_logo.png" alt="" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/akamai_logo.png" alt="" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/salesforce_logo.png" alt="" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/snowflake_logo.png" alt="" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/intel_logo.png" alt="" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/zscaler_logo.png" alt="" loading="lazy"></div>
-    <div class="nanda-logo-roll-item" aria-hidden="true"><img src="assets/companylogos/epfl_logo.png" alt="" loading="lazy"></div>
-  </div>
-</div>
-
----
-
 ## Words from Advisors
 
 Insights and perspectives on the emerging Agentic Web from leaders across AI research, industry, and governance:
@@ -682,8 +603,8 @@ Join researchers, builders, enterprises, and civic innovators shaping the Intern
     <span>Get Involved</span>
     <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
   </a>
-  <a href="community/start-a-chapter/" class="nanda-action-btn">
-    <span>Start a Chapter</span>
+  <a href="community/global-chapters/" class="nanda-action-btn">
+    <span>Global Chapters</span>
     <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
   </a>
   <a href="developer/open-source/" class="nanda-action-btn">

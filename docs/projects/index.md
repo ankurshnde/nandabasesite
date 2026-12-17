@@ -36,6 +36,16 @@ This page is a map of what is available and where each project sits; details rem
     <div class="nanda-project-desc">Interoperability bridge that makes local agents persistent, discoverable, and reachable across protocols and heterogeneous agent frameworks.</div>
   </a>
 
+  <a href="../webagentica/" target="_blank" rel="noopener noreferrer" class="nanda-project-row">
+    <div class="nanda-project-name">WebAgentica <span class="nanda-project-arrow">↗</span></div>
+    <div class="nanda-project-desc">Proposed open architecture for portable AI agents (<code>agent.pkg</code>) that anyone can create, publish, discover, download, and run with their own model, memory, tools, and budget.</div>
+  </a>
+
+  <a href="../hal/" target="_blank" rel="noopener noreferrer" class="nanda-project-row">
+    <div class="nanda-project-name">Human-Agent fLow (HAL) <span class="nanda-project-arrow">↗</span></div>
+    <div class="nanda-project-desc">Research and community initiative exploring how people understand, steer, and govern AI agents across individual (HAL 1), team (HAL 2), and population (HAL 3) scales.</div>
+  </a>
+
 </div>
 
 ## Applied Projects
@@ -62,17 +72,6 @@ These projects apply the NANDA stack to public-interest and civic settings. They
   <a href="http://digidoot.in" target="_blank" rel="noopener noreferrer" class="nanda-project-row">
     <div class="nanda-project-name">DigiDoot <span class="nanda-project-arrow">↗</span></div>
     <div class="nanda-project-desc">Personal citizen-agent framework designed to help citizens discover and use government and private services through natural language, voice, and local context.</div>
-  </a>
-
-</div>
-
-## Regional Initiatives
-
-<div class="nanda-project-list">
-
-  <a href="http://india.projectnanda.org" target="_blank" rel="noopener noreferrer" class="nanda-project-row">
-    <div class="nanda-project-name">Project NANDA India <span class="nanda-project-arrow">↗</span></div>
-    <div class="nanda-project-desc">Regional ecosystem grouping public-interest deployments in India, emphasizing personal agents and India’s digital public infrastructure.</div>
   </a>
 
 </div>

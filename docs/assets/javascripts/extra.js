@@ -1,6 +1,7 @@
 // NANDA Navigation & Header Controller
 window.toggleNandaEcosystem = function(open) {
   var modal = document.getElementById("nandaEcosystemModal");
+  var trigger = document.getElementById("nandaEcosystemTrigger");
   if (!modal) return;
   if (open) {
     modal.classList.add("nanda-ecosystem-modal--open");
@@ -10,9 +11,11 @@ window.toggleNandaEcosystem = function(open) {
     void modal.offsetWidth;
     modal.classList.add("nanda-ecosystem-modal--visible");
     modal.setAttribute("aria-hidden", "false");
+    if (trigger) trigger.setAttribute("aria-expanded", "true");
   } else {
     modal.classList.remove("nanda-ecosystem-modal--visible");
     modal.setAttribute("aria-hidden", "true");
+    if (trigger) trigger.setAttribute("aria-expanded", "false");
     document.body.style.overflow = "";
     setTimeout(function() {
       if (!modal.classList.contains("nanda-ecosystem-modal--visible")) {
@@ -32,7 +35,7 @@ window.toggleBayAreaModal = function(open, shouldUpdateUrl) {
   if (!modal) return;
 
   var currentPath = window.location.pathname.replace(/\/$/, "");
-  var isBayAreaUrl = currentPath.endsWith("/community/start-a-chapter/sf-bay-area");
+  var isBayAreaUrl = currentPath.endsWith("/community/global-chapters/sf-bay-area");
 
   if (open) {
     // If opening from within the chapter page, save the exact scroll position
@@ -49,7 +52,7 @@ window.toggleBayAreaModal = function(open, shouldUpdateUrl) {
 
     if (shouldUpdateUrl && !isBayAreaUrl) {
       try {
-        history.pushState({ bayAreaModal: true }, "", "/community/start-a-chapter/sf-bay-area/");
+        history.pushState({ bayAreaModal: true }, "", "/community/global-chapters/sf-bay-area/");
       } catch (e) {}
     }
   } else {
@@ -64,10 +67,10 @@ window.toggleBayAreaModal = function(open, shouldUpdateUrl) {
 
     if (shouldUpdateUrl) {
       if (window._bayAreaOpenedInPage) {
-        // Opened from within /community/start-a-chapter/
+        // Opened from within /community/global-chapters/
         // Use replaceState to change URL back without firing popstate / triggering Material instant page re-fetch
         try {
-          history.replaceState(null, "", "/community/start-a-chapter/");
+          history.replaceState(null, "", "/community/global-chapters/");
         } catch (e) {}
 
         // Restore scroll position so user never gets thrown to the top of the page
@@ -79,9 +82,9 @@ window.toggleBayAreaModal = function(open, shouldUpdateUrl) {
           });
         }
       } else if (isBayAreaUrl) {
-        // Direct cold load on /community/start-a-chapter/sf-bay-area/
-        // Exit to the SF Bay Area chapter card on /community/start-a-chapter/
-        window.location.href = "/community/start-a-chapter/#chapter-sf-bay-area";
+        // Direct cold load on /community/global-chapters/sf-bay-area/
+        // Exit to the SF Bay Area chapter card on /community/global-chapters/
+        window.location.href = "/community/global-chapters/#chapter-sf-bay-area";
       }
     } else {
       if (typeof window._bayAreaSavedScrollY === "number") {
@@ -142,7 +145,7 @@ const SITE_PAGES = [
   { path: "/publication/get-involved/", title: "Get Involved", section: "Research" },
   { path: "/projects/", title: "Overview", section: "Projects" },
   { path: "/community/", title: "Overview", section: "Community" },
-  { path: "/community/start-a-chapter/", title: "Start a Chapter!", section: "Community" },
+  { path: "/community/global-chapters/", title: "Global Chapters", section: "Community" },
   { path: "/developer/open-source/", title: "Open Source", section: "Contribute" },
   { path: "/developer/hackathons/", title: "Hackathons", section: "Contribute" },
   { path: "/developer/fellowships/", title: "Fellowships", section: "Contribute" },
@@ -475,21 +478,38 @@ function setupBackToTopButton() {
   handleScroll();
 }
 
+const STANDALONE_REDIRECT_PREFIXES = ["/hal", "/webagentica", "/brandkit", "/workshops"];
+
+function isStandaloneRedirectPath(pathname) {
+  if (!pathname) return false;
+  const normalized = pathname.toLowerCase();
+  return STANDALONE_REDIRECT_PREFIXES.some(
+    prefix => normalized === prefix || normalized.startsWith(prefix + "/")
+  );
+}
+
 function isExternalLink(href, linkElement) {
   if (!href) return false;
   href = href.trim();
   if (href.startsWith("#") || href.startsWith("javascript:") || href.startsWith("mailto:") || href.startsWith("tel:")) {
     return false;
   }
-  // Relative links without scheme are always internal
-  if (!/^(?:https?:)?\/\//i.test(href)) {
-    return false;
-  }
   try {
     const currentOrigin = window.location.origin.toLowerCase();
-    const url = new URL(href, window.location.origin);
+    const url = new URL(href, window.location.href);
     const targetHost = url.hostname.toLowerCase();
     const targetOrigin = url.origin.toLowerCase();
+    const pathLower = url.pathname.toLowerCase();
+
+    // PDF documents and standalone microsites always open in a new tab
+    if (pathLower.endsWith(".pdf") || isStandaloneRedirectPath(pathLower)) {
+      return true;
+    }
+
+    // Relative links without scheme that aren't standalone/PDF stay in same tab
+    if (!/^(?:https?:)?\/\//i.test(href)) {
+      return false;
+    }
 
     // Exact origin match (handles localhost, 127.0.0.1, pages.dev, projectnanda.org, etc.)
     if (targetOrigin === currentOrigin) {
@@ -523,6 +543,9 @@ function setupExternalLinks() {
     if (isExternalLink(href, link)) {
       link.setAttribute("target", "_blank");
       link.setAttribute("rel", "noopener noreferrer");
+      if (!link.getAttribute("title")) {
+        link.setAttribute("title", "Opens in a new tab");
+      }
       if (link.textContent.includes("↗")) {
         link.classList.add("nanda-has-arrow");
       }
@@ -583,6 +606,32 @@ function setupHeaderScrollFade() {
   handleScroll();
 }
 
+function updateWireTimestamps() {
+  document.querySelectorAll(".nanda-wire-rel[data-timestamp]").forEach(el => {
+    const ts = Date.parse(el.getAttribute("data-timestamp"));
+    if (isNaN(ts)) return;
+    const diffMs = Date.now() - ts;
+    const mins = Math.floor(diffMs / 60000);
+    const hrs = Math.floor(diffMs / 3600000);
+    const days = Math.floor(diffMs / 86400000);
+    let label = "";
+    if (mins < 60) {
+      label = mins <= 1 ? "Just now" : `${mins} minutes ago`;
+    } else if (hrs < 24) {
+      label = hrs === 1 ? "1 hour ago" : `${hrs} hours ago`;
+    } else if (days < 7) {
+      label = days === 1 ? "1 day ago" : `${days} days ago`;
+    } else if (days < 30) {
+      const weeks = Math.floor(days / 7);
+      label = weeks === 1 ? "1 week ago" : `${weeks} weeks ago`;
+    } else {
+      const months = Math.floor(days / 30);
+      label = months === 1 ? "1 month ago" : `${months} months ago`;
+    }
+    el.textContent = label;
+  });
+}
+
 function setupEcosystemModal() {
   // Global delegated click listener ensures clicks always work regardless of navigation state
   if (window._nandaEcosystemInitialized) return;
@@ -593,6 +642,12 @@ function setupEcosystemModal() {
     if (trigger) {
       e.preventDefault();
       window.toggleNandaEcosystem(true);
+      return;
+    }
+
+    const ecoLink = e.target.closest("#nandaEcosystemModal a.nanda-ecosystem-card");
+    if (ecoLink && !ecoLink.getAttribute("target")) {
+      window.toggleNandaEcosystem(false);
       return;
     }
 
@@ -761,7 +816,7 @@ setupImageLightbox();
 
 function setupBayAreaModal() {
   var currentPath = window.location.pathname.replace(/\/$/, "");
-  if (currentPath.endsWith("/community/start-a-chapter/sf-bay-area")) {
+  if (currentPath.endsWith("/community/global-chapters/sf-bay-area")) {
     window.toggleBayAreaModal(true, false);
   }
 
@@ -788,7 +843,7 @@ function setupBayAreaModal() {
     var modal = document.getElementById("nandaBayAreaModal");
     if (!modal) return;
     var path = window.location.pathname.replace(/\/$/, "");
-    if (path.endsWith("/community/start-a-chapter/sf-bay-area")) {
+    if (path.endsWith("/community/global-chapters/sf-bay-area")) {
       window.toggleBayAreaModal(true, false);
     } else {
       window.toggleBayAreaModal(false, false);
@@ -858,6 +913,89 @@ function setupThemeController() {
   window.setNandaTheme(current);
 }
 
+function setupChapterForm() {
+  var form = document.getElementById("nandaChapterForm");
+  if (!form || form.dataset.nandaBound === "1") return;
+  form.dataset.nandaBound = "1";
+
+  var submitBtn = document.getElementById("nandaChapterSubmit");
+  var statusBox = document.getElementById("nandaChapterStatus");
+
+  form.addEventListener("submit", function(e) {
+    e.preventDefault();
+    var fd = new FormData(form);
+    if (fd.get("_honey")) return;
+
+    var name = String(fd.get("name") || "").trim();
+    var email = String(fd.get("email") || "").trim();
+    var organization = String(fd.get("organization") || "").trim();
+    var proposal = String(fd.get("proposal") || "").trim();
+
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Submitting...";
+    }
+    if (statusBox) {
+      statusBox.hidden = true;
+      statusBox.className = "nanda-form-status";
+    }
+
+    fetch("https://formsubmit.co/ajax/ankur@agenticnet.org", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "Accept": "application/json"
+      },
+      body: JSON.stringify({
+        name: name,
+        email: email,
+        organization: organization,
+        proposal: proposal,
+        _url: window.location.href,
+        _subject: "New Global Chapter Proposal — " + name + " (" + organization + ")",
+        _template: "table"
+      })
+    })
+      .then(function(resp) {
+        return resp.json().catch(function() { return {}; }).then(function(data) {
+          if (!resp.ok) {
+            throw new Error((data && data.message) || ("Request failed: " + resp.status));
+          }
+          return data;
+        });
+      })
+      .then(function(data) {
+        if (data && (data.success === true || data.success === "true")) {
+          if (statusBox) {
+            statusBox.hidden = false;
+            statusBox.className = "nanda-form-status nanda-form-status--ok";
+            statusBox.textContent = "Thank you — your chapter proposal has been submitted.";
+          }
+          form.reset();
+        } else {
+          var msg = (data && data.message) ? String(data.message) : "Submission could not be confirmed.";
+          if (/activation/i.test(msg)) {
+            msg = "Form activation email sent to the chapter coordinator's inbox. Please click Activate Form in that email and submit once more.";
+          }
+          throw new Error(msg);
+        }
+      })
+      .catch(function(err) {
+        if (statusBox) {
+          statusBox.hidden = false;
+          statusBox.className = "nanda-form-status nanda-form-status--err";
+          statusBox.textContent = (err && err.message) ? err.message : "Unable to submit automatically right now. Please try again shortly.";
+        }
+      })
+      .finally(function() {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Submit Chapter Proposal";
+        }
+      });
+  });
+}
+
 function initNanda() {
   setupThemeController();
   setupSidebarStructure();
@@ -869,8 +1007,10 @@ function initNanda() {
   setupExternalLinks();
   setupHeaderScrollFade();
   setupEcosystemModal();
+  updateWireTimestamps();
   setupBayAreaModal();
   setupImageLightbox();
+  setupChapterForm();
 }
 
 if (document.readyState === "loading") {

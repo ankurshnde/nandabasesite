@@ -78,3 +78,11 @@ Examines whether existing Internet infrastructure should be extended for autonom
 Presents the NANDA Index, AgentFacts, and adaptive resolution as an architecture for discoverable, identifiable, and verifiable agents across organizational boundaries.
 
 [Explore More](../publication/index.md)
+
+---
+
+## Active Research Initiatives & Workshops
+
+- [**Human-Agent fLow (HAL)**](../hal/index.html) — Research and community initiative studying how people understand, steer, and govern AI agents across individual (HAL 1), team (HAL 2), and population (HAL 3) scales.
+- [**WebAgentica**](../webagentica/index.html) — Open architecture proposal for portable AI agents (`agent.pkg`): create anywhere, host anywhere, run anywhere.
+- [**Workshops**](workshops.md) — Academic workshops, poster sessions, and proceedings at NeurIPS 2026 and IEEE TPS 2026.

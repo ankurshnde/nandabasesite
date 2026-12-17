@@ -17,7 +17,7 @@ description: Curated keynotes, summit lectures, technical panels, and podcast co
     Explore keynotes, technical deep dives, conference panels, podcast conversations, and community sessions documenting the evolution of <strong>Project NANDA</strong> and the decentralized <strong>Agentic Web</strong>.
   </div>
   <div class="nanda-vault-tags">
-    <a href="#nanda-summits" class="nanda-vault-tag">NANDA Summits &amp; Keynotes (16)</a>
+    <a href="#nanda-summits" class="nanda-vault-tag">NANDA Summits &amp; Keynotes (17)</a>
     <a href="#protocol-standards" class="nanda-vault-tag">Protocol Standards (3)</a>
     <a href="#global-stages" class="nanda-vault-tag">Keynotes &amp; Panels (10)</a>
     <a href="#podcasts-docs" class="nanda-vault-tag">Podcasts &amp; Docs (8)</a>
@@ -269,6 +269,21 @@ description: Curated keynotes, summit lectures, technical panels, and podcast co
       <div class="nanda-vault-card-desc">Nick Cooper, Member of Technical Staff at OpenAI, explores routing, discovery, identity, and the emergent properties of Model Context Protocol (MCP) in agent swarms.</div>
       <div class="nanda-vault-footer">
         <a href="https://youtu.be/S2ksXKHbOUU" target="_blank" rel="noopener noreferrer" class="nanda-vault-pill-btn"><svg width="15" height="11" viewBox="0 0 68 48" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle;"><path d="M66.52 7.74C65.74 4.82 63.46 2.54 60.54 1.76C55.26 0.34 34 0.34 34 0.34C34 0.34 12.74 0.34 7.46 1.76C4.54 2.54 2.26 4.82 1.48 7.74C0.06 13.02 0.06 24 0.06 24C0.06 24 0.06 34.98 1.48 40.26C2.26 43.18 4.54 45.46 7.46 46.24C12.74 47.66 34 47.66 34 47.66C34 47.66 55.26 47.66 60.54 46.24C63.46 45.46 65.74 43.18 66.52 40.26C67.94 34.98 67.94 24 67.94 24C67.94 24 67.94 13.02 66.52 7.74Z" fill="#FF0000"/><path d="M27.06 34.14L44.74 24L27.06 13.86V34.14Z" fill="white"/></svg> <span>Watch on YouTube</span> <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="nanda-vault-card">
+    <div class="nanda-vault-player">
+      <iframe src="https://www.youtube.com/embed/QLIBxC357HE" title="Who Watches the Swarm? Introduction to HAL" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+    <div class="nanda-vault-body">
+      <div class="nanda-vault-badge-row">
+        <span class="nanda-vault-badge">Human-Agent fLow (HAL)</span>
+      </div>
+      <div class="nanda-vault-card-title">Who Watches the Swarm? Introduction to HAL</div>
+      <div class="nanda-vault-card-desc">Peter Danenberg, Vedh Krishnan, and Prof. Ramesh Raskar introduce Human-Agent fLow (HAL) across one agent, teams of agents, and populations of agents.</div>
+      <div class="nanda-vault-footer">
+        <a href="https://www.youtube.com/watch?v=QLIBxC357HE" target="_blank" rel="noopener noreferrer" class="nanda-vault-pill-btn"><svg width="15" height="11" viewBox="0 0 68 48" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle;"><path d="M66.52 7.74C65.74 4.82 63.46 2.54 60.54 1.76C55.26 0.34 34 0.34 34 0.34C34 0.34 12.74 0.34 7.46 1.76C4.54 2.54 2.26 4.82 1.48 7.74C0.06 13.02 0.06 24 0.06 24C0.06 24 0.06 34.98 1.48 40.26C2.26 43.18 4.54 45.46 7.46 46.24C12.74 47.66 34 47.66 34 47.66C34 47.66 55.26 47.66 60.54 46.24C63.46 45.46 65.74 43.18 66.52 40.26C67.94 34.98 67.94 24 67.94 24C67.94 24 67.94 13.02 66.52 7.74Z" fill="#FF0000"/><path d="M27.06 34.14L44.74 24L27.06 13.86V34.14Z" fill="white"/></svg> <span>Watch on YouTube</span> <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
       </div>
     </div>
   </div>

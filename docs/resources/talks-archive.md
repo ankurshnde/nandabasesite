@@ -161,6 +161,20 @@ Recorded keynote addresses, architectural deep dives, and expert panel sessions 
     <div class="nanda-talk-event">NANDA Ethics Working Group</div>
     <p class="nanda-talk-desc">Operational safety guardrails, attestation tokens, and cryptographic parent-in-the-loop controls for autonomous consumer and educational agents.</p>
   </a>
+
+  <!-- Talk 10: Who Watches the Swarm (HAL) -->
+  <a href="https://www.youtube.com/watch?v=QLIBxC357HE" target="_blank" rel="noopener noreferrer" class="nanda-talk-card">
+    <div class="nanda-talk-header">
+      <span class="nanda-talk-tag">Human-Agent fLow</span>
+      <span class="nanda-btn-arrow">↗</span>
+    </div>
+    <div class="nanda-talk-title">Who Watches the Swarm? Introduction to HAL</div>
+    <div class="nanda-talk-speaker">
+      <strong>Peter Danenberg, Vedh Krishnan &amp; Prof. Ramesh Raskar</strong>
+    </div>
+    <div class="nanda-talk-event">Project NANDA HAL Series</div>
+    <p class="nanda-talk-desc">An introduction to Human-Agent fLow (HAL) — how people understand, steer, and govern AI agents across individual, team, and population scales.</p>
+  </a>
 </div>
 
 ### Foundational Seminars &amp; Prior Research

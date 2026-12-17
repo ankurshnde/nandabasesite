@@ -55,6 +55,26 @@ Additional sections cover decentralized-AI philosophy, multistakeholder governan
     <div class="nanda-pub-title">Towards Sandboxes for the Internet of Agents</div>
   </a>
 
+  <a href="../webagentica/assets/paper/webagents-cic2026.pdf" target="_blank" rel="noopener noreferrer" class="nanda-pub-item">
+    <div class="nanda-pub-date">2026 &bull; CIC</div>
+    <div class="nanda-pub-title">WebAgents: Towards Portable Agents on the Open Web</div>
+  </a>
+
+  <a href="https://datatracker.ietf.org/doc/draft-raskar-net4ai-agent-portability/" target="_blank" rel="noopener noreferrer" class="nanda-pub-item">
+    <div class="nanda-pub-date">IETF DRAFT</div>
+    <div class="nanda-pub-title">Architecture for Portable AI Agent Workloads Across Internet Runtimes</div>
+  </a>
+
+  <a href="https://datatracker.ietf.org/doc/draft-raskar-scitt-agent-provenance/" target="_blank" rel="noopener noreferrer" class="nanda-pub-item">
+    <div class="nanda-pub-date">IETF DRAFT</div>
+    <div class="nanda-pub-title">SCITT Profile for Portable AI Agent Package Provenance</div>
+  </a>
+
+  <a href="https://datatracker.ietf.org/doc/draft-raskar-agentic-web-federated-resolution/" target="_blank" rel="noopener noreferrer" class="nanda-pub-item">
+    <div class="nanda-pub-date">IETF DRAFT</div>
+    <div class="nanda-pub-title">Registry-Assisted Resolution for Known Subjects Without DNS Discovery Anchors</div>
+  </a>
+
 </div>
 
 ## Agent Commerce
@@ -112,6 +132,11 @@ Additional sections cover decentralized-AI philosophy, multistakeholder governan
     <div class="nanda-pub-title">FLAME: A Framework for Learning in Agent-based Models</div>
   </a>
 
+  <a href="../workshops/ieeetps26/assets/papers/who-watches-the-swarm.pdf" target="_blank" rel="noopener noreferrer" class="nanda-pub-item">
+    <div class="nanda-pub-date">NOV 2026</div>
+    <div class="nanda-pub-title">Who Watches the Swarm? Human-Agent fLow (HAL) Across Individual, Team, and Population Scales</div>
+  </a>
+
 </div>
 
 ## Research Philosophy
@@ -140,6 +165,11 @@ Additional sections cover decentralized-AI philosophy, multistakeholder governan
 
 <div class="nanda-pub-list">
 
+  <a href="https://www.media.mit.edu/publications/digidoot-tradeoffs-in-achieving-citizen-centric-agentic-solutions/" target="_blank" rel="noopener noreferrer" class="nanda-pub-item">
+    <div class="nanda-pub-date">DEC 07, 2026</div>
+    <div class="nanda-pub-title">DigiDoot: Tradeoffs in Achieving Citizen-Centric Agentic Solutions</div>
+  </a>
+
   <a href="https://www.media.mit.edu/publications/ai-agents-for-kumbh-mela/" target="_blank" rel="noopener noreferrer" class="nanda-pub-item">
     <div class="nanda-pub-date">JAN 10, 2025</div>
     <div class="nanda-pub-title">AI Agents for Kumbh Mela</div>
@@ -151,5 +181,3 @@ Additional sections cover decentralized-AI philosophy, multistakeholder governan
   </a>
 
 </div>
-
-> **Note on Publications**: Entries include peer-reviewed papers, preprints, position papers, surveys, and white papers. Each publication record links to the authoritative paper, abstract, or project record. Categorization describes subject matter across the roadmap and does not imply a particular form of peer review.

@@ -1,9 +1,20 @@
 from bs4 import BeautifulSoup
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urljoin
 from mkdocs.utils import get_relative_url
 import re
 
-def is_external_url(href):
+STANDALONE_REDIRECT_PREFIXES = ("/hal", "/webagentica", "/brandkit", "/workshops")
+
+def is_standalone_redirect_path(path):
+    if not path:
+        return False
+    normalized = path.lower()
+    return any(
+        normalized == prefix or normalized.startswith(prefix + "/")
+        for prefix in STANDALONE_REDIRECT_PREFIXES
+    )
+
+def is_external_url(href, page_url=""):
     if not href:
         return False
     href = href.strip()
@@ -11,10 +22,14 @@ def is_external_url(href):
         return False
     parsed = urlparse(href)
     if parsed.scheme in ("http", "https"):
-        netloc = parsed.netloc.lower()
-        if netloc in ("projectnanda.org", "www.projectnanda.org", "nanda.ai", "www.nanda.ai", "localhost", "127.0.0.1"):
-            return False
+        host = (parsed.hostname or "").lower()
+        if host in ("projectnanda.org", "www.projectnanda.org", "nanda.ai", "www.nanda.ai", "localhost", "127.0.0.1"):
+            return is_standalone_redirect_path(parsed.path)
         return True
+    if not parsed.scheme:
+        base = "/" + (page_url or "").lstrip("/")
+        resolved = urlparse(urljoin(base, href))
+        return is_standalone_redirect_path(resolved.path)
     return False
 
 def get_nav_label(p):
@@ -73,11 +88,14 @@ def on_post_page(output, page, config):
             else:
                 article.append(nav_soup)
 
+    page_url = getattr(page, "url", "") or ""
     for a in soup.find_all("a"):
         href = a.get("href", "")
-        if is_external_url(href):
+        if is_external_url(href, page_url):
             a["target"] = "_blank"
             a["rel"] = "noopener noreferrer"
+            if not a.get("title"):
+                a["title"] = "Opens in a new tab"
             if "↗" in a.get_text():
                 classes = a.get("class", [])
                 if isinstance(classes, str):
@@ -99,9 +117,11 @@ def on_post_page(output, page, config):
                 href = a["href"]
 
             # Internal documents (e.g. PDF) should open in a new tab
-            if href.lower().endswith(".pdf"):
+            if href.lower().split("#")[0].split("?")[0].endswith(".pdf"):
                 a["target"] = "_blank"
                 a["rel"] = "noopener noreferrer"
+                if not a.get("title"):
+                    a["title"] = "Opens in a new tab"
             else:
                 # Internal page links must open in the same tab
                 if a.get("target") == "_blank":

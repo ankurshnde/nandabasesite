@@ -1,44 +1,130 @@
 ---
-title: Start a Chapter! - NANDA
-description: Start or join a Project NANDA local chapter and Innovation Council to advance the open agentic web.
+title: SF Bay Area Chapter - NANDA
+description: The founding chapter of Project NANDA, pioneering decentralized agentic infrastructure in Silicon Valley.
 ---
 
-# Start a Chapter! {: .nanda-main-title }
+# Global Chapters {: .nanda-main-title }
 
 A chapter is the local node of a single global network. It is not a franchise and not a separate project.
 
 Local chapters serve as interconnected nodes in a worldwide network, building on Project NANDA's vision to architect the open agentic web in the local environment through meetups, open-source work, startup and university connections, and policy conversations.
 
-Chapters promote the same open-source projects and shared technologies without inventing an isolated local stack. A chapter maintains an active public presence, stays closely connected to other chapters across the globe, and ensures that all public material it produces remains open and hosted by FAN.
+Chapters promote the same open-source projects and shared technologies without inventing an isolated local stack. A chapter maintains an active public presence, stays closely connected to other chapters across the globe, and ensures that all public material it produces remains open and hosted by Project NANDA.
 
 ---
 
-## Project NANDA Innovation Council
+## Chapter Roles & Value
 
-The **Innovation Council** constitutes the leadership core of a local chapter.
+Explore how regional contributors, leaders, advisors, partners, and institutions participate in a Project NANDA Global Chapter:
 
-Council leaders run the chapter, while council members collaborate actively with them. Together, they are the individuals who keep the local group tied to the broader global network: convening community events, driving open-source development, engaging startups and research universities, and stewarding the local side of public policy.
+=== "Overview"
 
-If you want to start a chapter in a city that is not currently listed below, you register for the Innovation Council first. That formal registration is what officially charters the new group as an authorized chapter of Project NANDA.
+    | Persona | Contribution | Value received |
+    | :--- | :--- | :--- |
+    | **Chapter leader** | 1 to 2 hours per week; task ownership; one visible outcome per week | A defined leadership role; shared responsibility across five people; central team support; a public record of chapter outputs |
+    | **Advisor** | About 30 minutes per quarter; expertise and introductions | Visibility into regional agentic AI work without operational duties |
+    | **Member** | Ideas, skills, and work on projects | Participation in research, open-source, and applied projects; access to regional events and partners; attribution on outputs; a route to leadership |
+    | **Partner** | Technical collaboration, problems, venues, or sponsorship | Access to members and events; defined project outcomes; clear branding and data rules |
+    | **Ecosystem organization** | Venues, student access, convening capacity | An operating model for regional engagement; education programs; civic application projects; connection to other chapters |
 
-To register, email [contact@projectnanda.org](mailto:contact@projectnanda.org).
+    Open a role tab above for details. All chapters operate under Project NANDA's Code of Conduct and Operations SOP.
 
----
+=== "Chapter Leaders"
 
-## Benefits for Leaders
+    **Who this is for.** Researchers, engineers, educators, or operators based in the region who can commit to regular work on the chapter.
 
-* **Early Adopter Advantage**: Pioneer the next wave of decentralized AI innovation and cultivate deep architectural expertise in multi-agent networks — a vital capability for the coming decade.
-* **Research & University Network**: Join a collaborative network that includes 15+ pioneering AI universities, participating in papers, specifications, and research previews before public release.
-* **Venture & Startup Access**: Direct access to founders, builders, and VC ecosystems building atop Project NANDA foundations.
-* **Commercial Pathways**: Gain early strategic insight into commercialization pathways, deployment architectures, and emerging market opportunities.
-* **Organizational Alignment**: Connect your institution or company directly with cutting-edge agentic AI trends and cross-sector partnerships.
+    **What you contribute.**
 
-## Benefits for Members
+    * Approximately 1 to 2 hours of work per week.
+    * Ownership of assigned tasks with target dates.
+    * A 30-minute online meeting every one or two weeks, and a monthly in-person meeting where practical.
+    * Delivery of at least one visible chapter outcome per week, shared across the council.
 
-* **Hands-On Workshops**: Participate in technical deep-dives, protocol sandboxes, research reviews, and collaborative hackathons.
-* **Expert Mentorship**: Direct knowledge exchange and guidance from leading decentralized AI researchers and core engineers.
-* **Speaking Opportunities**: Represent Project NANDA and take the stage at local meetups, conferences, and technical panels.
-* **Pioneer Recognition**: Receive official recognition as a pioneer member within the global open agentic web ecosystem.
+    **What you receive.**
+
+    * A defined leadership position in a regional chapter operating under the Project NANDA name.
+    * Shared responsibility: the model is designed so that no single person carries the chapter.
+    * Support from the central chapter team on coordination, branding, documentation, and follow-through.
+    * Review of the chapter proposal with the Core Team during setup.
+    * A documented record of events, publications, partnerships, and project outputs delivered under the chapter.
+
+    **Limits.** Council members do not speak officially for Project NANDA or make commitments on its behalf.
+
+=== "Advisors"
+
+    **Who this is for.** Senior researchers, industry practitioners, or ecosystem leaders in the region. Each chapter has five advisors.
+
+    **What you contribute.**
+
+    * Approximately 30 minutes per quarter.
+    * Advice on the chapter's focus, projects, and partnerships.
+    * Introductions to relevant organizations and people in the region.
+
+    **What you receive.**
+
+    * Early visibility into the chapter's research, education, and applied projects.
+    * Contact with the chapter's members, including students and early-career contributors.
+    * Association with the chapter's work without responsibility for its operations.
+
+    **Limits.** Advisors are described by their actual roles. The chapter will not describe you as an investor, partner, or sponsor unless that is accurate.
+
+=== "Members"
+
+    **Who this is for.** Students, researchers, engineers, founders, and professionals in the region who register through the chapter's membership form.
+
+    **What you contribute.**
+
+    * Ideas, skills, and work on chapter projects.
+    * Participation in events, discussions, and community channels.
+    * Adherence to the Code of Conduct.
+
+    **What you receive.**
+
+    * Participation in research, open-source development, and applied agentic AI projects, not attendance at events alone.
+    * Access to the chapter's events, partners, advisors, and other members in the region.
+    * Attribution on chapter outputs, which are published under an open-source or open-content license.
+    * A route to council or advisor roles as the chapter develops.
+    * Protection of your personal data under the chapter's privacy requirements.
+
+    **Limits.** Membership does not confer MIT affiliation or authority to represent Project NANDA.
+
+=== "Partners"
+
+    **Who this is for.** Startups, companies, enterprises, investors, and other organizations with interest in agentic AI in the region and the capacity to participate.
+
+    **What you contribute.**
+
+    * Technical collaboration, problem statements, or data for chapter projects.
+    * Venues, speakers, or sponsorship for events.
+    * Time from staff who can engage with members.
+
+    **What you receive.**
+
+    * Access to the chapter's members and events, including students and early-career contributors in the region.
+    * Participation in projects with a defined purpose, audience, and expected outcomes, planned two to three months in advance.
+    * Written rules on logo use, representation, and data handling that protect your organization as well as the chapter.
+    * Connection to the wider Project NANDA community through the chapter.
+
+    **Limits.** A partnership is not a Project NANDA endorsement unless specifically authorized. Partners do not receive member data.
+
+=== "Ecosystem Organizations"
+
+    **Who this is for.** Universities, research institutes, incubators, accelerators, industry associations, and government bodies in the region.
+
+    **What you contribute.**
+
+    * Venues for meetings and events.
+    * Access to students, researchers, or member companies.
+    * Convening capacity and communication channels.
+
+    **What you receive.**
+
+    * An operating model for agentic AI engagement, including a leadership structure, a weekly work cycle, and a Code of Conduct.
+    * Education and student programs run by the chapter.
+    * Applied projects relevant to local needs, following the Civic Agents examples.
+    * Connection to other Project NANDA chapters and to the central team.
+
+    **Limits.** The chapter does not present itself as an MIT chapter. Use of your organization's name or logo requires your permission.
 
 ---
 
@@ -58,7 +144,7 @@ These cities are already part of Project NANDA's ecosystem. Become a member of a
       <a href="https://sfbayarea.projectnanda.org/" target="_blank" rel="noopener noreferrer" class="nanda-chapter-btn nanda-chapter-btn--website nanda-has-arrow">Website <span class="nanda-btn-arrow">↗</span></a>
       <a href="https://chat.whatsapp.com/L5jfpeQCv200INAZuziole" target="_blank" rel="noopener noreferrer" class="nanda-chapter-btn nanda-chapter-btn--whatsapp nanda-has-arrow">WhatsApp <span class="nanda-btn-arrow">↗</span></a>
       <a href="https://www.linkedin.com/showcase/agentic-web-sf-bay-area-chapter" target="_blank" rel="noopener noreferrer" class="nanda-chapter-btn nanda-chapter-btn--linkedin nanda-has-arrow">LinkedIn <span class="nanda-btn-arrow">↗</span></a>
-      <a href="/community/start-a-chapter/sf-bay-area/" class="nanda-chapter-btn nanda-chapter-btn--learn-more nanda-has-arrow" onclick="event.preventDefault(); toggleBayAreaModal(true);">Learn More <span class="nanda-btn-arrow">↗</span></a>
+      <a href="/community/global-chapters/sf-bay-area/" class="nanda-chapter-btn nanda-chapter-btn--learn-more nanda-has-arrow" onclick="event.preventDefault(); toggleBayAreaModal(true);">Learn More <span class="nanda-btn-arrow">↗</span></a>
     </div>
   </div>
 
@@ -223,11 +309,45 @@ These cities are already part of Project NANDA's ecosystem. Become a member of a
 
 ## How to Start a Chapter
 
-Ready to bring Project NANDA to your metropolitan area? Follow this sequential process:
+Ready to bring Project NANDA to your city or area? Follow this sequential process:
 
 1. **Verify City Availability**: First confirm that your city or region is not already in the existing chapter directory above. If an active chapter exists, join that local community.
-2. **Register for the Innovation Council**: If your city is not yet established, send an email to [contact@projectnanda.org](mailto:contact@projectnanda.org) requesting Innovation Council registration. Please include your city name, background, and your goals for convening developers, researchers, startups, and civic partners.
+2. **Fill the Form Below**: If your city or area is not yet listed, fill out the chapter request form below with your city name, background, and goals for convening developers, researchers, startups, and civic partners.
 3. **Official Charter & Launch**: Wait for written confirmation and charter review before announcing a chapter, naming a public group after Project NANDA, or presenting yourself as the local lead.
+
+<form class="nanda-chapter-form" id="nandaChapterForm" method="POST">
+  <input type="hidden" name="_subject" value="New Global Chapter Proposal — Project NANDA">
+  <input type="hidden" name="_template" value="table">
+  <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+  <div class="nanda-form-grid">
+    <div class="nanda-form-field">
+      <label for="chapterName">Your Name <span class="nanda-form-req">*</span></label>
+      <input type="text" id="chapterName" name="name" placeholder="Your full name" required>
+    </div>
+    <div class="nanda-form-field">
+      <label for="chapterEmail">Your Email <span class="nanda-form-req">*</span></label>
+      <input type="email" id="chapterEmail" name="email" placeholder="you@example.org" required>
+    </div>
+  </div>
+
+  <div class="nanda-form-field">
+    <label for="chapterOrg">Organization / Affiliation <span class="nanda-form-req">*</span></label>
+    <input type="text" id="chapterOrg" name="organization" placeholder="University, company, research lab, or community organization" required>
+  </div>
+
+  <div class="nanda-form-field">
+    <label for="chapterProposal">Tell Us About Your Proposed Chapter <span class="nanda-form-req">*</span></label>
+    <textarea id="chapterProposal" name="proposal" rows="5" placeholder="Include your city or region, a one-sentence mission, your focus across research, innovation, education, or a local niche (and how it aligns with Project NANDA), the initiatives you plan to run, and the proposed leaders, advisors, and founding members." required></textarea>
+  </div>
+
+  <div class="nanda-form-actions">
+    <button type="submit" class="nanda-action-btn nanda-chapter-submit" id="nandaChapterSubmit">
+      <span>Submit Chapter Proposal</span>
+    </button>
+  </div>
+  <div class="nanda-form-status" id="nandaChapterStatus" role="status" aria-live="polite" hidden></div>
+</form>
 
 <div class="nanda-notice-box">
   <strong>Student & University Chapters</strong>: Campus-based student groups and academic ambassador programs are chartered separately through <a href="https://www.nandashapers.org/">NANDA Shapers</a>.

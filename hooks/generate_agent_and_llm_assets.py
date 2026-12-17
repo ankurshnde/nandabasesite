@@ -11,7 +11,7 @@ ORDERED_DOC_FILES = [
     ("Hackathons & Challenges", "developer/hackathons.md"),
     ("Fellowships & Research", "developer/fellowships.md"),
     ("Meet the Team & Advisors", "people/team.md"),
-    ("Start a Chapter & Global Hubs", "community/start-a-chapter.md"),
+    ("Global Chapters & Hubs", "community/global-chapters.md"),
     ("Frequently Asked Questions", "resources/faq.md"),
     ("Talks & Keynotes Archive", "resources/talks-archive.md"),
 ]

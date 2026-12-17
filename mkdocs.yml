@@ -94,24 +94,29 @@ markdown_extensions:
 nav:
   - Research:
     - Overview: research/index.md
+    - Workshops: research/workshops.md
     - Publications: publication/index.md
     - NANDA Index: publication/nanda-index.md
     - Get Involved: publication/get-involved.md
   - Projects:
     - Overview: projects/index.md
+    - Human-Agent fLow (HAL) ↗: /hal/
+    - WebAgentica ↗: /webagentica/
     - NEST ↗: https://nest.projectnanda.org/
     - NANDA Town ↗: https://nandatown.projectnanda.org/
     - Civic Agents ↗: https://civicagents.projectnanda.org/
   - Community:
     - Overview: community/index.md
     - Events ↗: https://lu.ma/nanda
-    - Start a Chapter!: community/start-a-chapter.md
+    - Global Chapters: community/global-chapters.md
     - Youth Chapter ↗: https://nandashapers.org/
   - Contribute:
     - Open Source: developer/open-source.md
     - Hackathons: developer/hackathons.md
     - Fellowships: developer/fellowships.md
   - Resources:
+    - Brand Kit ↗: /brandkit/
+    - Media & Brand Assets: resources/media-kit.md
     - FAQ: resources/faq.md
     - Talks & Archive: resources/talks-archive.md
     - Video Vault: resources/video-vault.md

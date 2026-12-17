@@ -11,37 +11,37 @@ Project NANDA’s community is the network of people and local chapters around i
 
 <div class="nanda-stats-grid">
   <div class="nanda-stats-card">
-    <div class="nanda-stats-number">10,000+</div>
+    <div class="nanda-stats-number">15,000+</div>
     <div class="nanda-stats-label">Community Members</div>
     <div class="nanda-stats-desc">Global Network Participants</div>
   </div>
   <div class="nanda-stats-card">
-    <div class="nanda-stats-number">61</div>
+    <div class="nanda-stats-number">80+</div>
     <div class="nanda-stats-label">Collaborations</div>
-    <div class="nanda-stats-desc">Leading Organizations</div>
+    <div class="nanda-stats-desc">Leading Industry &amp; Academic Orgs</div>
   </div>
   <div class="nanda-stats-card">
-    <div class="nanda-stats-number">15+</div>
+    <div class="nanda-stats-number">25+</div>
     <div class="nanda-stats-label">Papers</div>
     <div class="nanda-stats-desc">Research Publications</div>
   </div>
   <div class="nanda-stats-card">
-    <div class="nanda-stats-number">150+</div>
-    <div class="nanda-stats-label">Webinars</div>
-    <div class="nanda-stats-desc">Education Sessions</div>
+    <div class="nanda-stats-number">250+</div>
+    <div class="nanda-stats-label">Webinars &amp; Talks</div>
+    <div class="nanda-stats-desc">Education &amp; Technical Sessions</div>
   </div>
   <div class="nanda-stats-card">
-    <div class="nanda-stats-number">15+</div>
+    <div class="nanda-stats-number">25+</div>
     <div class="nanda-stats-label">Hackathons</div>
     <div class="nanda-stats-desc">Innovation Challenges</div>
   </div>
   <div class="nanda-stats-card">
-    <div class="nanda-stats-number">100+</div>
+    <div class="nanda-stats-number">180+</div>
     <div class="nanda-stats-label">Speakers</div>
-    <div class="nanda-stats-desc">Industry Experts</div>
+    <div class="nanda-stats-desc">Industry &amp; Research Experts</div>
   </div>
   <div class="nanda-stats-card">
-    <div class="nanda-stats-number">75+</div>
+    <div class="nanda-stats-number">100+</div>
     <div class="nanda-stats-label">Projects</div>
     <div class="nanda-stats-desc">Active Initiatives</div>
   </div>
@@ -54,7 +54,7 @@ Project NANDA’s community is the network of people and local chapters around i
 
 ## How Can You Join?
 
-* **Start or Join a Chapter**: Launch a local hub or connect with regional organizers on the [Start a Chapter!](start-a-chapter.md) page.
+* **Global Chapters**: Launch a local hub or connect with regional organizers on the [Global Chapters](global-chapters.md) page.
 * **Student Ambassadors**: Become a student ambassador by joining the youth chapter at [NANDA Shapers](https://www.nandashapers.org/).
 * **Research Groups**: Join active paper-writing labs and collaborative research teams via the [Get Involved](../publication/get-involved.md) page.
 * **Event Calendar**: Subscribe to upcoming community webinars, hackathons, and talks on the [Luma Calendar](https://lu.ma/nanda).

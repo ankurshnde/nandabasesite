@@ -19,7 +19,7 @@ To understand the agentic ecosystem:
 - [Hackathons](https://projectnanda.org/developer/hackathons.md): Civic agent challenges, KumbhDoot, and global builder events.
 - [Fellowships](https://projectnanda.org/developer/fellowships.md): Academic research and engineering fellowship programs.
 - [Team & Advisors](https://projectnanda.org/people/team.md): Contributors, steering committee, and advisory board.
-- [Start a Chapter](https://projectnanda.org/community/start-a-chapter.md): Local chapter guidelines and city hubs worldwide (SF Bay Area, New Jersey, AusNZ, Spain, etc.).
+- [Global Chapters](https://projectnanda.org/community/global-chapters.md): Local chapter guidelines and city hubs worldwide (SF Bay Area, New Jersey, AusNZ, Spain, etc.).
 - [Frequently Asked Questions](https://projectnanda.org/resources/faq.md): Governance, licensing, security, and comparison to existing standards.
 - [Talks Archive](https://projectnanda.org/resources/talks-archive.md): Keynotes, workshops, and conference presentations.
 

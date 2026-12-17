@@ -9,9 +9,27 @@ NANDA Hackathons bring together developers, researchers, and builders from acros
 
 ---
 
-## Upcoming Hackathons
+## Upcoming &amp; Active Challenges
 
-We are currently planning our upcoming hackathons with partners from academic, developer, and venture ecosystems.
+<div class="nanda-hackathons-list">
+
+  <a href="https://cognizant-agenticweb.devpost.com/" target="_blank" rel="noopener noreferrer" class="nanda-hackathon-card">
+    <div class="nanda-hackathon-info">
+      <div class="nanda-hackathon-title">Open Agentic Web Challenge <span class="nanda-btn-arrow">↗</span></div>
+      <div class="nanda-hackathon-desc">Global challenge hosted by Cognizant with technology contributions from Cognizant AI Lab, Mozilla Otari, AWS, and Project NANDA (WebAgentica) — building portable agents for the Open Agentic Web.</div>
+    </div>
+    <div class="nanda-hackathon-partner">Cognizant &bull; Mozilla Otari &bull; AWS</div>
+  </a>
+
+  <a href="https://halhack.projectnanda.org/" target="_blank" rel="noopener noreferrer" class="nanda-hackathon-card">
+    <div class="nanda-hackathon-info">
+      <div class="nanda-hackathon-title">HAL Hackathon Pilot <span class="nanda-btn-arrow">↗</span></div>
+      <div class="nanda-hackathon-desc">Prototype and experiment with Human-Agent fLow (HAL) — building tools, evaluations, and interfaces that let people understand and steer teams and populations of AI agents.</div>
+    </div>
+    <div class="nanda-hackathon-partner">Project NANDA HAL</div>
+  </a>
+
+</div>
 
 If you are interested in hosting, sponsoring, or partnering for a local or global NANDA hackathon, reach out to us at [contact@projectnanda.org](mailto:contact@projectnanda.org).
 

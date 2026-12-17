@@ -115,7 +115,7 @@
 </header>
 
 <!-- NANDA Ecosystem Trigger Button (Anchored at bottom-left border dividing sidebar and content) -->
-<button id="nandaEcosystemTrigger" class="nanda-ecosystem-trigger" onclick="toggleNandaEcosystem(true)" aria-label="Explore NANDA Ecosystem Projects" title="NANDA Ecosystem">
+<button id="nandaEcosystemTrigger" class="nanda-ecosystem-trigger" onclick="toggleNandaEcosystem(true)" aria-label="Explore Project NANDA Ecosystem" aria-expanded="false" title="Project NANDA Ecosystem">
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="12" cy="12" r="10"></circle>
     <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
@@ -129,8 +129,7 @@
   <div class="nanda-ecosystem-container">
     <div class="nanda-ecosystem-header">
       <div class="nanda-ecosystem-header-text">
-        <h2 id="nandaEcosystemTitle" class="nanda-ecosystem-title">NANDA Ecosystem</h2>
-        <p class="nanda-ecosystem-subtitle">Explore live networks, testbeds, and civic agent deployments.</p>
+        <h2 id="nandaEcosystemTitle" class="nanda-ecosystem-title">Project NANDA Ecosystem</h2>
       </div>
       <div class="nanda-ecosystem-close-wrapper">
         <button id="nandaEcosystemClose" class="nanda-ecosystem-close" onclick="toggleNandaEcosystem(false)" aria-label="Close Ecosystem Window">
@@ -143,41 +142,143 @@
       </div>
     </div>
 
-    <div class="nanda-ecosystem-grid">
-      <a href="https://nandatown.projectnanda.org/" target="_blank" rel="noopener noreferrer" class="nanda-ecosystem-card">
-        <div class="nanda-ecosystem-card-title">NANDA Town <span class="nanda-ecosystem-arrow">↗</span></div>
-        <div class="nanda-ecosystem-card-desc">A sandbox for building and testing protocols for AI agents.</div>
-      </a>
+    <div class="nanda-ecosystem-sections">
+      <!-- Column 1: Core Infrastructure -->
+      <section class="nanda-ecosystem-section" data-eco-group="infrastructure">
+        <div class="nanda-ecosystem-section-head">
+          <h3 class="nanda-ecosystem-section-title">Core Infrastructure &amp; Protocols</h3>
+          <span class="nanda-ecosystem-section-line"></span>
+        </div>
+        <div class="nanda-ecosystem-grid">
+          <a href="https://nandaindex.org/" target="_blank" rel="noopener noreferrer" class="nanda-ecosystem-card">
+            <div class="nanda-ecosystem-card-top">
+              <div class="nanda-ecosystem-card-title">NANDA Index</div>
+              <div class="nanda-ecosystem-card-meta">
+                <span class="nanda-ecosystem-badge">Discovery</span>
+                <span class="nanda-ecosystem-arrow">↗</span>
+              </div>
+            </div>
+            <div class="nanda-ecosystem-card-desc">First-hop discovery mapping identities to authoritative agent descriptors.</div>
+          </a>
 
-      <a href="https://nandaindex.org/" target="_blank" rel="noopener noreferrer" class="nanda-ecosystem-card">
-        <div class="nanda-ecosystem-card-title">NANDA Index <span class="nanda-ecosystem-arrow">↗</span></div>
-        <div class="nanda-ecosystem-card-desc">First-hop discovery infrastructure mapping identities to authoritative agent descriptors.</div>
-      </a>
+          <a href="https://host39.org/" target="_blank" rel="noopener noreferrer" class="nanda-ecosystem-card">
+            <div class="nanda-ecosystem-card-top">
+              <div class="nanda-ecosystem-card-title">Host39 / AgentFacts</div>
+              <div class="nanda-ecosystem-card-meta">
+                <span class="nanda-ecosystem-badge">Identity</span>
+                <span class="nanda-ecosystem-arrow">↗</span>
+              </div>
+            </div>
+            <div class="nanda-ecosystem-card-desc">Public registry hosting verified AgentFacts and signed agent cards.</div>
+          </a>
 
-      <a href="https://nest.projectnanda.org/" target="_blank" rel="noopener noreferrer" class="nanda-ecosystem-card">
-        <div class="nanda-ecosystem-card-title">NEST <span class="nanda-ecosystem-arrow">↗</span></div>
-        <div class="nanda-ecosystem-card-desc">NANDA X sandbox &amp; testbed: build, test, launch, and connect with agentic projects worldwide.</div>
-      </a>
+          <a href="{{ 'webagentica/' | url }}" target="_blank" rel="noopener noreferrer" class="nanda-ecosystem-card">
+            <div class="nanda-ecosystem-card-top">
+              <div class="nanda-ecosystem-card-title">WebAgentica</div>
+              <div class="nanda-ecosystem-card-meta">
+                <span class="nanda-ecosystem-badge">Portable Agents</span>
+                <span class="nanda-ecosystem-arrow">↗</span>
+              </div>
+            </div>
+            <div class="nanda-ecosystem-card-desc">Open architecture for portable web agents (<code>agent.pkg</code>) that run anywhere.</div>
+          </a>
 
-      <a href="https://civicagents.projectnanda.org/" target="_blank" rel="noopener noreferrer" class="nanda-ecosystem-card">
-        <div class="nanda-ecosystem-card-title">Civic Agents <span class="nanda-ecosystem-arrow">↗</span></div>
-        <div class="nanda-ecosystem-card-desc">Resident-first infrastructure for AI-powered public service access.</div>
-      </a>
+          <a href="https://github.com/projnanda/adapter" target="_blank" rel="noopener noreferrer" class="nanda-ecosystem-card">
+            <div class="nanda-ecosystem-card-top">
+              <div class="nanda-ecosystem-card-title">NANDA Adapter</div>
+              <div class="nanda-ecosystem-card-meta">
+                <span class="nanda-ecosystem-badge">Interoperability</span>
+                <span class="nanda-ecosystem-arrow">↗</span>
+              </div>
+            </div>
+            <div class="nanda-ecosystem-card-desc">Protocol bridge connecting local agents across MCP, A2A, and HTTPS.</div>
+          </a>
+        </div>
+      </section>
 
-      <a href="https://host39.org/" target="_blank" rel="noopener noreferrer" class="nanda-ecosystem-card">
-        <div class="nanda-ecosystem-card-title">Host39 <span class="nanda-ecosystem-arrow">↗</span></div>
-        <div class="nanda-ecosystem-card-desc">The passport layer: public registry service hosting verified AgentFacts and agent cards.</div>
-      </a>
+      <!-- Column 2: Research & Testbeds -->
+      <section class="nanda-ecosystem-section" data-eco-group="research">
+        <div class="nanda-ecosystem-section-head">
+          <h3 class="nanda-ecosystem-section-title">Research &amp; Testbeds</h3>
+          <span class="nanda-ecosystem-section-line"></span>
+        </div>
+        <div class="nanda-ecosystem-grid">
+          <a href="{{ 'hal/' | url }}" target="_blank" rel="noopener noreferrer" class="nanda-ecosystem-card">
+            <div class="nanda-ecosystem-card-top">
+              <div class="nanda-ecosystem-card-title">Human-Agent fLow (HAL)</div>
+              <div class="nanda-ecosystem-card-meta">
+                <span class="nanda-ecosystem-badge">Oversight</span>
+                <span class="nanda-ecosystem-arrow">↗</span>
+              </div>
+            </div>
+            <div class="nanda-ecosystem-card-desc">Research on how people steer and govern teams and populations of AI agents.</div>
+          </a>
 
-      <a href="https://kumbhdoot.org/" target="_blank" rel="noopener noreferrer" class="nanda-ecosystem-card">
-        <div class="nanda-ecosystem-card-title">KumbhDoot <span class="nanda-ecosystem-arrow">↗</span></div>
-        <div class="nanda-ecosystem-card-desc">AI agent for every pilgrim in Nashik Kumbh Mela.</div>
-      </a>
+          <a href="https://nest.projectnanda.org/" target="_blank" rel="noopener noreferrer" class="nanda-ecosystem-card">
+            <div class="nanda-ecosystem-card-top">
+              <div class="nanda-ecosystem-card-title">NEST</div>
+              <div class="nanda-ecosystem-card-meta">
+                <span class="nanda-ecosystem-badge">Testbed</span>
+                <span class="nanda-ecosystem-arrow">↗</span>
+              </div>
+            </div>
+            <div class="nanda-ecosystem-card-desc">Open sandbox to build, test, launch, and connect agentic projects worldwide.</div>
+          </a>
 
-      <a href="https://digidoot.in/" target="_blank" rel="noopener noreferrer" class="nanda-ecosystem-card">
-        <div class="nanda-ecosystem-card-title">Doot <span class="nanda-ecosystem-arrow">↗</span></div>
-        <div class="nanda-ecosystem-card-desc">AI agent for every Indian citizen.</div>
-      </a>
+          <a href="https://nandatown.projectnanda.org/" target="_blank" rel="noopener noreferrer" class="nanda-ecosystem-card">
+            <div class="nanda-ecosystem-card-top">
+              <div class="nanda-ecosystem-card-title">NANDA Town</div>
+              <div class="nanda-ecosystem-card-meta">
+                <span class="nanda-ecosystem-badge">Simulation</span>
+                <span class="nanda-ecosystem-arrow">↗</span>
+              </div>
+            </div>
+            <div class="nanda-ecosystem-card-desc">Multi-agent simulation sandbox for testing protocols, trust, and coordination.</div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Column 3: Civic Deployments -->
+      <section class="nanda-ecosystem-section" data-eco-group="civic">
+        <div class="nanda-ecosystem-section-head">
+          <h3 class="nanda-ecosystem-section-title">Civic Deployments</h3>
+          <span class="nanda-ecosystem-section-line"></span>
+        </div>
+        <div class="nanda-ecosystem-grid">
+          <a href="https://civicagents.projectnanda.org/" target="_blank" rel="noopener noreferrer" class="nanda-ecosystem-card">
+            <div class="nanda-ecosystem-card-top">
+              <div class="nanda-ecosystem-card-title">Civic Agents</div>
+              <div class="nanda-ecosystem-card-meta">
+                <span class="nanda-ecosystem-badge">Public Sector</span>
+                <span class="nanda-ecosystem-arrow">↗</span>
+              </div>
+            </div>
+            <div class="nanda-ecosystem-card-desc">Resident-first infrastructure for AI-powered municipal and public service access.</div>
+          </a>
+
+          <a href="https://kumbhdoot.org/" target="_blank" rel="noopener noreferrer" class="nanda-ecosystem-card">
+            <div class="nanda-ecosystem-card-top">
+              <div class="nanda-ecosystem-card-title">KumbhDoot</div>
+              <div class="nanda-ecosystem-card-meta">
+                <span class="nanda-ecosystem-badge">Nashik 2027</span>
+                <span class="nanda-ecosystem-arrow">↗</span>
+              </div>
+            </div>
+            <div class="nanda-ecosystem-card-desc">Voice-first multilingual AI agent for pilgrims at the Nashik Kumbh Mela.</div>
+          </a>
+
+          <a href="https://digidoot.in/" target="_blank" rel="noopener noreferrer" class="nanda-ecosystem-card">
+            <div class="nanda-ecosystem-card-top">
+              <div class="nanda-ecosystem-card-title">Doot</div>
+              <div class="nanda-ecosystem-card-meta">
+                <span class="nanda-ecosystem-badge">Citizen AI</span>
+                <span class="nanda-ecosystem-arrow">↗</span>
+              </div>
+            </div>
+            <div class="nanda-ecosystem-card-desc">Personal citizen agent helping residents navigate public and private services.</div>
+          </a>
+        </div>
+      </section>
     </div>
   </div>
 </div>

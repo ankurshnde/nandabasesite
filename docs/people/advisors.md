@@ -9,7 +9,7 @@ description: Scientific, industry, and institutional advisors guiding Project NA
 Project NANDA is guided by an international collective of academic researchers, industry leaders, technologists, and public sector innovators advancing decentralized AI agent infrastructure, identity, and governance.
 </div>
 
-<div class="nanda-portrait-grid">
+<div id="voices-shaping-the-open-agentic-web" class="nanda-portrait-grid">
   <div class="nanda-portrait-card">
     <div class="nanda-portrait-media">
       <img src="/assets/advisors/Ramesh%20Raskar.jpeg" alt="Ramesh Raskar" class="nanda-portrait-img" loading="lazy">
