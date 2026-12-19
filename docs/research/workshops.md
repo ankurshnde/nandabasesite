@@ -3,49 +3,64 @@ title: Workshops - Project NANDA
 description: Academic workshops, demonstrations, and proceedings advancing the open Agentic Web.
 ---
 
-# Workshops
+# Workshops {: .nanda-main-title }
 
-Conversations, demonstrations, and systems research for the open Agentic Web.
+<div class="nanda-workshops-lead">
+Academic workshops, systems demonstrations, and peer-reviewed discussions advancing the open Agentic Web.
+</div>
 
 ---
 
 ## Featured Workshops
 
-<div class="nanda-updates-list">
-  <div class="nanda-update-row">
-    <div class="nanda-update-main">
-      <div class="nanda-update-meta">
-        <span class="nanda-update-context">NeurIPS 2026</span>
-        <span class="nanda-update-sep">/</span>
-        <span class="nanda-update-type">Completed Workshop &bull; Dec 13, 2026</span>
-      </div>
-      <div class="nanda-update-title">1st NeurIPS Workshop on Agentic Web</div>
-      <p class="nanda-update-desc">Full-day workshop featuring invited keynotes, Poster Sessions I &amp; II, and a hands-on session on constructing an agent for the Open Agentic Web.</p>
-    </div>
-    <div class="nanda-update-side">
-      <a href="../../workshops/neurips26/" class="nanda-update-action">
-        <span>Explore NeurIPS 2026</span>
-        <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+<div class="nanda-workshops-grid">
+  <article class="nanda-workshop-card">
+    <div class="nanda-workshop-meta">NeurIPS 2026 &bull; Dec 13, 2026 &bull; Atlanta, GA</div>
+    <h3 class="nanda-workshop-title">1st NeurIPS Workshop on Agentic Web</h3>
+    <div class="nanda-workshop-subtitle">Decentralized, Continually-Adapting Agent Ecosystems</div>
+    <p class="nanda-workshop-desc">Full-day workshop at the Georgia World Congress Center featuring invited keynotes, Poster Sessions I &amp; II, and a hands-on session on constructing an agent for the Open Agentic Web.</p>
+    <div class="nanda-workshop-footer">
+      <a href="../../workshops/neurips26/" class="nanda-chapter-btn">
+        <span>Workshop Page</span>
+        <span class="nanda-btn-arrow">↗</span>
+      </a>
+      <a href="https://openreview.net/group?id=NeurIPS.cc/2026/Workshop/AgenticWeb" target="_blank" rel="noopener noreferrer" class="nanda-chapter-btn">
+        <span>OpenReview Papers</span>
+        <span class="nanda-btn-arrow">↗</span>
       </a>
     </div>
-  </div>
+  </article>
 
-  <div class="nanda-update-row">
-    <div class="nanda-update-main">
-      <div class="nanda-update-meta">
-        <span class="nanda-update-context">IEEE TPS 2026 &bull; San Jose, CA</span>
-        <span class="nanda-update-sep">/</span>
-        <span class="nanda-update-type">Completed Workshop &bull; Nov 6, 2026</span>
-      </div>
-      <div class="nanda-update-title">1st IEEE Workshop on Networked AI Agents in a Decentralized Architecture</div>
-      <p class="nanda-update-desc">Co-located with IEEE TPS 2026, bringing together researchers and practitioners to explore agent discovery, trust, privacy, security, interoperability, and evaluation for decentralized agent networks.</p>
-    </div>
-    <div class="nanda-update-side">
-      <a href="../../workshops/ieeetps26/" class="nanda-update-action">
+  <article class="nanda-workshop-card">
+    <div class="nanda-workshop-meta">IEEE TPS 2026 &bull; Nov 4–6, 2026 &bull; San Jose, CA</div>
+    <h3 class="nanda-workshop-title">1st IEEE Workshop on Networked AI Agents in a Decentralized Architecture</h3>
+    <div class="nanda-workshop-subtitle">Discovery, Trust, Privacy, Security &amp; Interoperability</div>
+    <p class="nanda-workshop-desc">Co-located with IEEE TPS 2026, convening researchers and practitioners to examine agent discovery, NANDA Index demos, cryptographic attestation, interoperability, and decentralized evaluation.</p>
+    <div class="nanda-workshop-footer">
+      <a href="../../workshops/ieeetps26/" class="nanda-chapter-btn">
         <span>Workshop Archive</span>
-        <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        <span class="nanda-btn-arrow">↗</span>
       </a>
     </div>
+  </article>
+</div>
+
+---
+
+## Core Workshop Themes
+
+<div class="nanda-workshop-themes">
+  <div class="nanda-workshop-theme-card">
+    <div class="nanda-workshop-theme-title">Discovery &amp; Interoperability</div>
+    <p class="nanda-workshop-theme-desc">Agent capability representations, NANDA Index resolution, cross-protocol bridges (A2A, MCP, HTTPS), and web-scale retrieval.</p>
+  </div>
+  <div class="nanda-workshop-theme-card">
+    <div class="nanda-workshop-theme-title">Adaptive Collectives</div>
+    <p class="nanda-workshop-theme-desc">Continual multi-agent learning over dynamic networks, distributed credit assignment, and shared evaluation testbeds.</p>
+  </div>
+  <div class="nanda-workshop-theme-card">
+    <div class="nanda-workshop-theme-title">Trust, Safety &amp; Governance</div>
+    <p class="nanda-workshop-theme-desc">Manipulation-resistant reputation, signed attestations, incentive alignment, and accountable human oversight across agent scales.</p>
   </div>
 </div>
 
@@ -53,52 +68,35 @@ Conversations, demonstrations, and systems research for the open Agentic Web.
 
 ## From the IEEE TPS 2026 Workshop
 
-<style>
-  .nanda-workshop-gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 16px;
-    margin-top: 16px;
-  }
-  .nanda-workshop-gallery figure {
-    margin: 0;
-    border-radius: 12px;
-    overflow: hidden;
-    border: 1px solid var(--md-default-fg-color--lightest, #e2e8f0);
-    background: var(--md-default-bg-color, #ffffff);
-  }
-  .nanda-workshop-gallery img {
-    width: 100%;
-    height: 190px;
-    object-fit: cover;
-    display: block;
-  }
-  .nanda-workshop-gallery figcaption {
-    padding: 10px 14px;
-    font-size: 0.85rem;
-    font-weight: 600;
-  }
-</style>
-
 <div class="nanda-workshop-gallery">
-  <figure>
-    <img src="../../assets/workshops/ieeetps26/nandaindex-demo.png" alt="NandaIndex demonstration at the IEEE TPS 2026 NANDA workshop" loading="lazy">
+  <figure class="nanda-workshop-photo">
+    <div class="nanda-workshop-photo-frame">
+      <img src="../../assets/workshops/ieeetps26/nandaindex-demo.png" alt="NandaIndex demonstration at the IEEE TPS 2026 NANDA workshop" loading="lazy">
+    </div>
     <figcaption>NandaIndex demonstration</figcaption>
   </figure>
-  <figure>
-    <img src="../../assets/workshops/ieeetps26/swarm-talk.png" alt="Who Watches the Swarm keynote presentation" loading="lazy">
+  <figure class="nanda-workshop-photo">
+    <div class="nanda-workshop-photo-frame">
+      <img src="../../assets/workshops/ieeetps26/swarm-talk.png" alt="Who Watches the Swarm keynote presentation" loading="lazy">
+    </div>
     <figcaption>Who Watches the Swarm keynote</figcaption>
   </figure>
-  <figure>
-    <img src="../../assets/workshops/ieeetps26/panel.png" alt="Panel discussion at the IEEE TPS 2026 NANDA workshop" loading="lazy">
+  <figure class="nanda-workshop-photo">
+    <div class="nanda-workshop-photo-frame">
+      <img src="../../assets/workshops/ieeetps26/panel.png" alt="Panel discussion at the IEEE TPS 2026 NANDA workshop" loading="lazy">
+    </div>
     <figcaption>Panel discussion</figcaption>
   </figure>
-  <figure>
-    <img src="../../assets/workshops/ieeetps26/speaker.png" alt="Workshop speaker presenting" loading="lazy">
+  <figure class="nanda-workshop-photo">
+    <div class="nanda-workshop-photo-frame">
+      <img src="../../assets/workshops/ieeetps26/speaker.png" alt="Workshop speaker presenting" loading="lazy">
+    </div>
     <figcaption>Workshop discussion</figcaption>
   </figure>
-  <figure>
-    <img src="../../assets/workshops/ieeetps26/workshop-room.png" alt="Workshop room and attendees" loading="lazy">
+  <figure class="nanda-workshop-photo">
+    <div class="nanda-workshop-photo-frame">
+      <img src="../../assets/workshops/ieeetps26/workshop-room.png" alt="Workshop room and attendees" loading="lazy">
+    </div>
     <figcaption>Community gathering</figcaption>
   </figure>
 </div>

@@ -2,6 +2,11 @@
 
 > Networked AI Agents in a Decentralized Architecture (NANDA) is an open research and infrastructure initiative establishing foundational protocols, registries, and discovery primitives for the Internet of AI Agents. Originating from research at the MIT Media Lab Camera Culture Group, NANDA operates under the Foundation for Agentic Networks (FAN).
 
+## Agent Fast-Lane & Ethical Usage
+- **Preferred ingestion:** Read `/llms-full.txt` or the direct `.md` mirrors linked below instead of scraping HTML pages.
+- **Policy & Rate Limits:** [Agent Usage & Ethics Policy](https://projectnanda.org/.well-known/agent-policy.json) (MIT attribution required; no automated form spam or contact harvesting).
+- **Integrity Checksums:** [Build-Time SHA-256 Manifest](https://projectnanda.org/.well-known/llms-integrity.json).
+
 ## The Core Analogy
 To understand the agentic ecosystem:
 - **A2A (Agent-to-Agent)** is the streets and transport network.
@@ -13,15 +18,35 @@ To understand the agentic ecosystem:
 ## Primary Documentation & Research
 - [Home & Architectural Manifesto](https://projectnanda.org/index.md): Core vision, layered protocol model, and FAQs.
 - [About Project NANDA](https://projectnanda.org/about/index.md): Research history, MIT Media Lab origins, and mission.
+- [Research Overview](https://projectnanda.org/research/index.md): Research lab agenda, open architecture questions, and themes.
+- [Workshops & Call for Papers](https://projectnanda.org/research/workshops.md): IEEE NANDA workshops, CFPs, and proceedings.
+- [Publications & Research Papers](https://projectnanda.org/publication/index.md): Foundational Architecture, Interoperability, and Governance papers.
 - [NANDA Index Architecture](https://projectnanda.org/publication/nanda-index.md): First-hop discovery infrastructure, resolution wire protocol (IETF draft alignment), and operational sequence.
+- [Get Involved in Research](https://projectnanda.org/publication/get-involved.md): Research + Writing Lab tracks and participation forms.
+- [Projects Overview](https://projectnanda.org/projects/index.md): Live ecosystem deployments and experimental testbeds.
+
+## Developer & Community Documentation
+- [Developer Hub](https://projectnanda.org/developer/index.md): Entry point for builders contributing to NANDA infrastructure.
 - [Developer Open Source & Code](https://projectnanda.org/developer/open-source.md): GitHub repositories, reference implementations, and SDK guides.
 - [Reference Implementation](https://projectnanda.org/developer/reference-implementation.md): End-to-end code walkthrough for hosting agent descriptors and registry resolution.
+- [Build with NANDA](https://projectnanda.org/developer/build-with-nanda.md): Builder onboarding and integration pathways.
 - [Hackathons](https://projectnanda.org/developer/hackathons.md): Civic agent challenges, KumbhDoot, and global builder events.
 - [Fellowships](https://projectnanda.org/developer/fellowships.md): Academic research and engineering fellowship programs.
-- [Team & Advisors](https://projectnanda.org/people/team.md): Contributors, steering committee, and advisory board.
-- [Global Chapters](https://projectnanda.org/community/global-chapters.md): Local chapter guidelines and city hubs worldwide (SF Bay Area, New Jersey, AusNZ, Spain, etc.).
+- [Community Overview](https://projectnanda.org/community/index.md): Global contributor ecosystem and engagement channels.
+- [Events](https://projectnanda.org/community/events.md): Upcoming summits, seminars, and community sessions.
+- [Global Chapters](https://projectnanda.org/community/global-chapters.md): Local chapter guidelines and city hubs worldwide.
+- [SF Bay Area Chapter](https://projectnanda.org/community/global-chapters/sf-bay-area.md): San Francisco Bay Area leadership and local activities.
+- [Youth Chapter (NANDA Shapers)](https://projectnanda.org/community/youth-chapter.md): Global student builders and chapters.
+
+## People, Governance & Resources
+- [Team & Contributors](https://projectnanda.org/people/team.md): Core researchers, builders, and steering contributors.
+- [Advisory Board & Key Voices](https://projectnanda.org/people/advisors.md): Industry, academic, and policy leaders shaping the Agentic Web.
 - [Frequently Asked Questions](https://projectnanda.org/resources/faq.md): Governance, licensing, security, and comparison to existing standards.
 - [Talks Archive](https://projectnanda.org/resources/talks-archive.md): Keynotes, workshops, and conference presentations.
+- [Video Vault](https://projectnanda.org/resources/video-vault.md): Recorded talks, demos, and educational sessions.
+- [Media & Brand Assets](https://projectnanda.org/resources/media-kit.md): Official logos, branding guidelines, and press assets.
+- [Prior Work](https://projectnanda.org/resources/previous-work.md): Foundational MIT decentralized AI and privacy research.
+- [Privacy Policy](https://projectnanda.org/privacy.md): Site privacy and telemetry notice.
 
 ## Live Ecosystem & Sandboxes
 - [NANDA Town](https://nandatown.projectnanda.org/): Interactive sandbox for testing agentic protocols.
@@ -36,6 +61,9 @@ To understand the agentic ecosystem:
 - [AgentFacts Passport](https://projectnanda.org/.well-known/agentfacts.json): Cryptographic attestations, governance, and metadata.
 - [A2A Agent Card](https://projectnanda.org/.well-known/agent-card.json): Agent-to-Agent protocol communication contract.
 - [MCP Tools Manifest](https://projectnanda.org/.well-known/mcp.json): Model Context Protocol tools for querying NANDA documentation and resolving identities.
+- [AI Catalog](https://projectnanda.org/.well-known/ai-catalog.json): Published catalog of Project NANDA agent manifests.
+- [Agent Usage & Ethics Policy](https://projectnanda.org/.well-known/agent-policy.json): Rate-limit guidance, attribution rules, and prohibited automated actions.
+- [Integrity Manifest](https://projectnanda.org/.well-known/llms-integrity.json): SHA-256 digests for all machine-readable files and Markdown mirrors.
 - [Full Documentation Dump](https://projectnanda.org/llms-full.txt): Complete consolidated Markdown context for LLMs and RAG pipelines.
 
 ## Official Community & Social Channels
@@ -46,4 +74,3 @@ To understand the agentic ecosystem:
 - [GitHub](https://github.com/projnanda): projnanda
 - [YouTube](https://www.youtube.com/@ProjectNANDA): @ProjectNANDA
 - [Discord](https://discord.com/invite/BxnPBEqd88): Community Hub
-

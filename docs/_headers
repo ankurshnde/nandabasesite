@@ -13,11 +13,19 @@
 
 /llms.txt
   Access-Control-Allow-Origin: *
+  Content-Type: text/markdown; charset=utf-8
   Cache-Control: public, max-age=3600
 
 /llms-full.txt
   Access-Control-Allow-Origin: *
+  Content-Type: text/markdown; charset=utf-8
   Cache-Control: public, max-age=3600
+
+/*.md
+  Access-Control-Allow-Origin: *
+  Content-Type: text/markdown; charset=utf-8
+  Cache-Control: public, max-age=3600
+  X-Robots-Tag: noindex
 
 /robots.txt
   Access-Control-Allow-Origin: *

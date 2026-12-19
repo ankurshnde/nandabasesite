@@ -41,4 +41,8 @@ Sitemap: https://projectnanda.org/sitemap.xml
 # Authoritative Passport: https://projectnanda.org/.well-known/agentfacts.json
 # A2A Agent Card: https://projectnanda.org/.well-known/agent-card.json
 # MCP Tools Manifest: https://projectnanda.org/.well-known/mcp.json
+# AI Catalog: https://projectnanda.org/.well-known/ai-catalog.json
+# Ethical Usage Policy & Rate Guidance: https://projectnanda.org/.well-known/agent-policy.json
+# Integrity Checksums: https://projectnanda.org/.well-known/llms-integrity.json
+# Clean Markdown Mirrors: https://projectnanda.org/*.md (listed in llms.txt)
 # Host39 Registry Verification: https://host39.org/agents/projectnanda

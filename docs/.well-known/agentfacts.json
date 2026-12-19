@@ -50,7 +50,10 @@
     "a2a": "https://projectnanda.org/.well-known/agent-card.json",
     "mcp": "https://projectnanda.org/.well-known/mcp.json",
     "ai_catalog": "https://projectnanda.org/.well-known/ai-catalog.json",
-    "llms_context": "https://projectnanda.org/llms.txt"
+    "agent_policy": "https://projectnanda.org/.well-known/agent-policy.json",
+    "llms_context": "https://projectnanda.org/llms.txt",
+    "llms_full_context": "https://projectnanda.org/llms-full.txt",
+    "llms_integrity": "https://projectnanda.org/.well-known/llms-integrity.json"
   },
   "license": "MIT",
   "contact": {

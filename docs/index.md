@@ -59,8 +59,6 @@ description: Project NANDA is an open initiative building foundational discovery
   </article>
 </div>
 
----
-
 ## About Project NANDA
 
 Project NANDA (Networked AI Agents in Decentralized Architecture) originated at MIT and aims to dismantle the four critical choke points within this ecosystem's infrastructure by focusing on consensus-driven innovation:
@@ -75,15 +73,15 @@ Project NANDA (Networked AI Agents in Decentralized Architecture) originated at 
   </div>
 </div>
 
-We are pioneering the foundational infrastructure for the Internet of AI Agents – enabling autonomous systems to **interact, transact, and collaborate seamlessly.**
+We are building the foundational infrastructure for the Internet of AI Agents – enabling autonomous systems to **interact, transact, and collaborate seamlessly.**
 
 ### What Project NANDA includes
 
-* **[NANDA Index ↗](https://nandaindex.org/)** A federated, multi-operator directory of pointers from identity to authoritative source. Think of it as a quilt of independently run indexes, not one central database.   
-* **[Nanda Town ↗](https://nandatown.projectnanda.org/)** An open-source sandbox for designing and running multi-agent experiments. A scenario defines agents, roles, rules, failures, protocol-layer choices, and metrics in YAML; Nanda Town runs it and records interaction traces as JSON for inspection or replay.
-* **[NANDA Adapter ↗](https://github.com/projnanda/adapter)** An open-source bridge that brings an existing agent — built with frameworks like LangChain or CrewAI, or custom logic — onto the network and makes it discoverable.   
-* **[WebAgentica](webagentica/)** An open architecture for portable web agents (`agent.pkg`) that anyone can create, publish, discover, download, and run with their own model, memory, tools, and budget.
-* **[Human-Agent fLow (HAL)](hal/)** A research and community initiative exploring how people understand, steer, and govern AI agents across individual (HAL 1), team (HAL 2), and population (HAL 3) scales.
+* **[NANDA Index ↗](https://nandaindex.org/)** Think of it as DNS for the agentic web — a federated, multi-operator directory that resolves an agent’s identity to its authoritative endpoint across a quilt of independent indexes, not one central database.
+* **[NANDA Town ↗](https://nandatown.projectnanda.org/)** Think of it as Disneyland for AI agents — an open-source simulation sandbox where you configure agents, roles, and protocol rules in YAML, run multi-agent experiments safely, and record JSON traces for replay.
+* **[NANDA Adapter ↗](https://github.com/projnanda/adapter)** An open-source network bridge that plugs any existing agent — built with LangChain, CrewAI, or custom code — onto the open network so it becomes persistent, discoverable, and reachable across protocols.
+* **[WebAgentica](webagentica/)** An open package architecture (`agent.pkg`) for portable web agents — letting anyone create, publish, discover, download, and run agents with their own model, memory, tools, and budget.
+* **[Human-Agent fLow (HAL)](hal/)** A research and community initiative exploring how people understand, steer, and govern networked AI agents across individual (HAL 1), team (HAL 2), and population (HAL 3) scales.
 
 ---
 
@@ -102,28 +100,28 @@ Project NANDA’s roadmap describes the development of an Internet of AI Agents 
 ## Our Three-Pronged Approach
 
 <div class="nanda-pillars-grid">
-  <div class="nanda-pillar-card">
+  <a href="research/index.md" class="nanda-pillar-card">
     <div class="nanda-pillar-num">1</div>
     <div class="nanda-pillar-title">Technology</div>
     <p class="nanda-pillar-desc">Building open discovery technology, interoperability standards, and reference implementations through a collective of top minds across academia and industry.</p>
-  </div>
-  <div class="nanda-pillar-card">
+  </a>
+  <a href="projects/index.md" class="nanda-pillar-card">
     <div class="nanda-pillar-num">2</div>
     <div class="nanda-pillar-title">Social Mission</div>
     <p class="nanda-pillar-desc">Working to maintain an open, neutral Agentic Web for independent innovators while ensuring robust safety, transparency, and data sovereignty.</p>
-  </div>
-  <div class="nanda-pillar-card">
+  </a>
+  <a href="people/advisors.md" class="nanda-pillar-card">
     <div class="nanda-pillar-num">3</div>
     <div class="nanda-pillar-title">Venture Ecosystem</div>
     <p class="nanda-pillar-desc">Fostering a wide coalition of founders, academic labs, and investors building autonomous agents, tooling, and decentralized services.</p>
-  </div>
+  </a>
 </div>
 
 > **Built on Proven MIT Research:** Drawing on breakthroughs in AutoML, split learning, privacy-preserving architectures, and decentralized multi-agent coordination. Coalition partners gain early access to emerging standards, reference implementations, and collaborative working groups.
 
 ---
 
-## Voices Shaping the Open Agentic Web
+## Advisors and Speakers
 
 Cloud, research, infrastructure, safety, and venture leaders building the agent ecosystem:
 
@@ -139,7 +137,7 @@ Cloud, research, infrastructure, safety, and venture leaders building the agent 
       <div class="nanda-portrait-org">Founder, Project NANDA</div>
       <div class="nanda-portrait-actions">
         <a href="https://youtu.be/yXxHb3LMygw" target="_blank" rel="noopener noreferrer" class="nanda-advisor-talk-pill">
-          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg>
           <span>Watch Keynote</span>
         </a>
       </div>
@@ -157,7 +155,7 @@ Cloud, research, infrastructure, safety, and venture leaders building the agent 
       <div class="nanda-portrait-org">Internet Pioneer &bull; Advisor, Project NANDA</div>
       <div class="nanda-portrait-actions">
         <a href="https://www.youtube.com/shorts/MFWHSwD-EZ8" target="_blank" rel="noopener noreferrer" class="nanda-advisor-talk-pill">
-          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg>
           <span>Watch Keynote</span>
         </a>
       </div>
@@ -175,7 +173,7 @@ Cloud, research, infrastructure, safety, and venture leaders building the agent 
       <div class="nanda-portrait-org">Dell Technologies</div>
       <div class="nanda-portrait-actions">
         <a href="https://youtu.be/WJ3xGAKqmGs" target="_blank" rel="noopener noreferrer" class="nanda-advisor-talk-pill">
-          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg>
           <span>Watch Keynote</span>
         </a>
       </div>
@@ -193,7 +191,7 @@ Cloud, research, infrastructure, safety, and venture leaders building the agent 
       <div class="nanda-portrait-org">Microsoft &bull; Creator, NLWeb</div>
       <div class="nanda-portrait-actions">
         <a href="https://www.youtube.com/watch?v=P0YKIRD8eQk" target="_blank" rel="noopener noreferrer" class="nanda-advisor-talk-pill">
-          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg>
           <span>Watch Keynote</span>
         </a>
       </div>
@@ -208,10 +206,10 @@ Cloud, research, infrastructure, safety, and venture leaders building the agent 
     <div class="nanda-portrait-content">
       <div class="nanda-portrait-name">Jessica Rosenworcel</div>
       <div class="nanda-portrait-role">Former Chairwoman</div>
-      <div class="nanda-portrait-org">FCC (Federal Communications Commission)</div>
+      <div class="nanda-portrait-org">FCC</div>
       <div class="nanda-portrait-actions">
         <a href="https://youtu.be/qQebYJclTno" target="_blank" rel="noopener noreferrer" class="nanda-advisor-talk-pill">
-          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg>
           <span>Watch Keynote</span>
         </a>
       </div>
@@ -229,7 +227,7 @@ Cloud, research, infrastructure, safety, and venture leaders building the agent 
       <div class="nanda-portrait-org">OpenAI</div>
       <div class="nanda-portrait-actions">
         <a href="https://youtu.be/S2ksXKHbOUU" target="_blank" rel="noopener noreferrer" class="nanda-advisor-talk-pill">
-          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg>
           <span>Watch Keynote</span>
         </a>
       </div>
@@ -239,7 +237,7 @@ Cloud, research, infrastructure, safety, and venture leaders building the agent 
 
 <div style="text-align: center; margin: 1.5rem 0 2.5rem 0;">
   <a href="people/advisors/#voices-shaping-the-open-agentic-web" class="nanda-action-btn">
-    <span>See More Advisors and Key Voices</span>
+    <span>See More Advisors and Speakers</span>
     <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
   </a>
 </div>
@@ -492,7 +490,7 @@ Core system blueprints, runtime handshakes, and architectural frameworks:
 
 ---
 
-## Project NANDA Architecture & Ecosystem (masterdeck, intro and demo)
+## Master Deck
 
 The core architectural overview of Project NANDA, detailing the transition from static web infrastructure to a decentralized Internet of AI Agents:
 
